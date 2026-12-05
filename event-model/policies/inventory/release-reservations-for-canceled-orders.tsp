@@ -1,4 +1,4 @@
-// m1spec-artifact: policy 73b46ca1-532f-4b67-bdf5-60b0a0273621/5a00a071-6c5b-4da2-bf78-b21c858ce56e
+// m1spec-artifact: policy 80cd6a51-7095-4fcf-81f6-c7ec05e2e5eb/5a00a071-6c5b-4da2-bf78-b21c858ce56e
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const policy: PolicyRules = #{
   id: "5a00a071-6c5b-4da2-bf78-b21c858ce56e",
   name: "Release reservations for canceled orders",
-  language: "73b46ca1-532f-4b67-bdf5-60b0a0273621",
+  language: "80cd6a51-7095-4fcf-81f6-c7ec05e2e5eb",
   languageName: "Inventory",
   reactions: #[
     #{

@@ -1,4 +1,4 @@
-// m1spec-artifact: event b6645ef9-d874-4044-b1e7-e5fd820fad72/4cbc1bbf-b0fb-41bc-9723-a9af1da64618
+// m1spec-artifact: event 0d861f6c-eb97-4b6c-98df-64512d98c646/4cbc1bbf-b0fb-41bc-9723-a9af1da64618
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const event: EventContract = #{
   id: "4cbc1bbf-b0fb-41bc-9723-a9af1da64618",
   name: "OrderPlaced",
-  language: "b6645ef9-d874-4044-b1e7-e5fd820fad72",
+  language: "0d861f6c-eb97-4b6c-98df-64512d98c646",
   languageName: "Order",
   response: #{
     enabled: false,

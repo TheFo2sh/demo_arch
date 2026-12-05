@@ -9,25 +9,25 @@ const system: SystemColumns = #{
   name: "FulfillmentService",
   stories: #[
     #{
-      story: "7884b18d-2de1-4b76-9722-c8622ef915dc",
+      story: "a6a09cc4-9b27-4bad-80d2-13ab5a2e55cd",
       storyName: "Cancel an order",
       commands: #[
         #{
-          language: "2516ebaa-2109-4646-b1cc-a0e2941e2509",
+          language: "c19bc950-68af-47ec-9792-5b9ebcf04946",
           id: "653488cb-417e-4efc-b2f4-4cb6f3fbb769",
           name: "CancelFulfillment",
         },
       ],
       policies: #[
         #{
-          language: "2516ebaa-2109-4646-b1cc-a0e2941e2509",
+          language: "c19bc950-68af-47ec-9792-5b9ebcf04946",
           id: "933a6a0d-37f3-457d-9c1a-8989e14f826d",
           name: "Cancel fulfillment for canceled orders",
         },
       ],
       events: #[
         #{
-          language: "2516ebaa-2109-4646-b1cc-a0e2941e2509",
+          language: "c19bc950-68af-47ec-9792-5b9ebcf04946",
           id: "c9f2915d-f340-4e0c-9e63-731bdae7c6fb",
           name: "FulfillmentCanceled",
         },

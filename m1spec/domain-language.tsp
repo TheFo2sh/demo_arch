@@ -51,6 +51,10 @@ model DomainLanguage {
   name: string;
   description?: string;
   icon?: string;
+
+  /** Its colour on M1Spec's canvas, `#rrggbb`. */
+  color?: string;
+
   workObjects: LanguageWorkObject[];
   actors: LanguageActor[];
   commands: LanguageCommand[];

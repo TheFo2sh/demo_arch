@@ -1,11 +1,11 @@
-// m1spec-artifact: workObjects b6645ef9-d874-4044-b1e7-e5fd820fad72
+// m1spec-artifact: workObjects 0d861f6c-eb97-4b6c-98df-64512d98c646
 import "../../m1spec/main.tsp";
 
 using M1Spec;
 
 /** The work objects of the domain language "Order", as TypeSpec models. */
 const workObjects: WorkObjectSchema = #{
-  language: "b6645ef9-d874-4044-b1e7-e5fd820fad72",
+  language: "0d861f6c-eb97-4b6c-98df-64512d98c646",
   languageName: "Order",
 };
 

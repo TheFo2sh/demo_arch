@@ -1,4 +1,4 @@
-// m1spec-artifact: policy de1bf796-63df-48fe-b3ee-1888f29aa8aa/9632c4b8-1e27-46ff-87a2-d7f38d30f5de
+// m1spec-artifact: policy 8bb762d2-fa06-40c4-aea2-adc926b8f81e/9632c4b8-1e27-46ff-87a2-d7f38d30f5de
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const policy: PolicyRules = #{
   id: "9632c4b8-1e27-46ff-87a2-d7f38d30f5de",
   name: "Cancel or refund payment for canceled orders",
-  language: "de1bf796-63df-48fe-b3ee-1888f29aa8aa",
+  language: "8bb762d2-fa06-40c4-aea2-adc926b8f81e",
   languageName: "Payment",
   reactions: #[
     #{

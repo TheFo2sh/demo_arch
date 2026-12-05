@@ -1,11 +1,11 @@
-// m1spec-artifact: workObjects 73b46ca1-532f-4b67-bdf5-60b0a0273621
+// m1spec-artifact: workObjects 80cd6a51-7095-4fcf-81f6-c7ec05e2e5eb
 import "../../m1spec/main.tsp";
 
 using M1Spec;
 
 /** The work objects of the domain language "Inventory", as TypeSpec models. */
 const workObjects: WorkObjectSchema = #{
-  language: "73b46ca1-532f-4b67-bdf5-60b0a0273621",
+  language: "80cd6a51-7095-4fcf-81f6-c7ec05e2e5eb",
   languageName: "Inventory",
 };
 
