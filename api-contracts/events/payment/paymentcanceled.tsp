@@ -10,9 +10,9 @@ const event: EventContract = #{
   language: "8b3606a6-779d-44ba-8bb6-853907d5ad14",
   languageName: "Payment",
   response: #{
-    enabled: false,
+    enabled: true,
     statusCode: 200,
-    body: "{}",
+    body: "{\"orderReference\":\"ORD-1001\",\"payment\":{\"amount\":10000,\"currency\":\"USD\",\"status\":\"canceled\",\"orderReference\":\"ORD-1001\",\"attempts\":[],\"capturedAmount\":0},\"providerReference\":\"CHG-1001\"}",
   },
 };
 
@@ -20,15 +20,18 @@ model EventEnvelope {
   specversion: string = "1.0";
   id: string;
   type: string = "Payment.PaymentCanceled";
-  source: string = "/payments";
+  source: string;
   data: EventData;
 }
 
 model EventData {
+  orderReference: string;
   payment: Payment;
+  providerReference: string;
   reason?: PaymentCancellationReason;
 }
 
+/** A customer payment that may be authorized, captured, canceled, or refunded. */
 model Payment {
   amount: int64;
   currency: string;
@@ -56,11 +59,13 @@ enum PaymentStatus {
   Canceled: "canceled",
 }
 
+/** The type and optional display name of the method used for a Payment. */
 model PaymentMethod {
   type: PaymentMethodType;
   displayName?: string;
 }
 
+/** A recorded attempt to process a Payment. */
 model PaymentAttempt {
   paymentId: string;
   amount: int64;

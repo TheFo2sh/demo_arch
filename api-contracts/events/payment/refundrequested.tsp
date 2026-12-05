@@ -10,9 +10,9 @@ const event: EventContract = #{
   language: "8b3606a6-779d-44ba-8bb6-853907d5ad14",
   languageName: "Payment",
   response: #{
-    enabled: false,
+    enabled: true,
     statusCode: 200,
-    body: "{}",
+    body: "{\"refund\":{\"paymentId\":\"PAY-1001\",\"amount\":10000,\"currency\":\"USD\",\"status\":\"pending\"},\"providerReference\":\"CHG-1001\"}",
   },
 };
 
@@ -20,14 +20,16 @@ model EventEnvelope {
   specversion: string = "1.0";
   id: string;
   type: string = "Payment.RefundRequested";
-  source: string = "/refunds";
+  source: string;
   data: EventData;
 }
 
 model EventData {
   refund: Refund;
+  providerReference: string;
 }
 
+/** A requested or recorded repayment of money for a Payment. */
 model Refund {
   paymentId: string;
   amount: int64;

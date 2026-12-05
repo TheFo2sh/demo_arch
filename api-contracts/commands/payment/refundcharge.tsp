@@ -12,34 +12,29 @@ const command: CommandContract = #{
   rest: #{
     enabled: true,
     method: "POST",
-    url: "/charges/refund",
+    url: "/charges/{providerReference}/refund",
   },
+  restDecidedBy: "ai",
 };
 
 model input {
-  chargeId: string;
-  refundId: string;
+  providerReference: string;
+  paymentId: string;
   amount: int64;
 }
 
-model computed {}
+model computed {
+  status: ChargeStatus;
+}
 
 model output {
   charge: Charge;
+  paymentId: string;
+  amount: int64;
+  declineReason?: string;
 }
 
 model `context` {}
-
-/** The provider's own record of an authorization on a payment method - what it authorizes, captures, refunds and voids. */
-model Charge {
-  paymentId: string;
-  providerReference: string;
-  amount: int64;
-  currency: string;
-  capturedAmount: int64;
-  refundedAmount: int64;
-  status: ChargeStatus;
-}
 
 enum ChargeStatus {
   Authorized: "authorized",
@@ -48,4 +43,15 @@ enum ChargeStatus {
   PartiallyRefunded: "partially_refunded",
   Refunded: "refunded",
   Voided: "voided",
+}
+
+/** The provider's own record of an authorization on a payment method, including what it authorizes, captures, refunds, and voids. */
+model Charge {
+  paymentId: string;
+  providerReference: string;
+  amount: int64;
+  currency: string;
+  capturedAmount: int64;
+  refundedAmount: int64;
+  status: ChargeStatus;
 }

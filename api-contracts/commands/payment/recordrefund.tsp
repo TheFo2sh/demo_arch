@@ -12,16 +12,19 @@ const command: CommandContract = #{
   rest: #{
     enabled: true,
     method: "POST",
-    url: "/refunds/record-result",
+    url: "/refunds/{paymentId}/record-result",
   },
+  restDecidedBy: "ai",
 };
 
 model input {
-  refundId: string;
+  paymentId: string;
   charge: Charge;
 }
 
-model computed {}
+model computed {
+  status: RefundStatus;
+}
 
 model output {
   refund: Refund;
@@ -29,7 +32,7 @@ model output {
 
 model `context` {}
 
-/** The provider's own record of an authorization on a payment method - what it authorizes, captures, refunds and voids. */
+/** The provider's own record of an authorization on a payment method, including what it authorizes, captures, refunds, and voids. */
 model Charge {
   paymentId: string;
   providerReference: string;
@@ -40,6 +43,13 @@ model Charge {
   status: ChargeStatus;
 }
 
+enum RefundStatus {
+  Pending: "pending",
+  Succeeded: "succeeded",
+  Failed: "failed",
+}
+
+/** A requested or recorded repayment of money for a Payment. */
 model Refund {
   paymentId: string;
   amount: int64;
@@ -55,12 +65,6 @@ enum ChargeStatus {
   PartiallyRefunded: "partially_refunded",
   Refunded: "refunded",
   Voided: "voided",
-}
-
-enum RefundStatus {
-  Pending: "pending",
-  Succeeded: "succeeded",
-  Failed: "failed",
 }
 
 enum RefundReason {

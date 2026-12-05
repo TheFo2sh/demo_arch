@@ -12,22 +12,43 @@ const command: CommandContract = #{
   rest: #{
     enabled: true,
     method: "POST",
-    url: "/orders/cancel",
+    url: "/orders/{orderNumber}/cancel",
   },
+  restDecidedBy: "ai",
 };
 
 model input {
-  orderReference: string;
+  orderNumber: string;
   reason: OrderCancellationReason;
 }
 
-model computed {}
+model computed {
+  status: OrderStatus;
+  paymentStatus: PaymentStatus;
+}
 
 model output {
   order: Order;
+  reason: OrderCancellationReason;
+  paymentStatus: PaymentStatus;
+  reservations: ReservationReference[];
 }
 
 model `context` {}
+
+model ReservationReference {
+  reference: string;
+}
+
+enum PaymentStatus {
+  Pending: "pending",
+  Authorized: "authorized",
+  Captured: "captured",
+  PartiallyRefunded: "partially_refunded",
+  Refunded: "refunded",
+  Failed: "failed",
+  Canceled: "canceled",
+}
 
 enum OrderCancellationReason {
   RequestedByCustomer: "requested_by_customer",
@@ -36,6 +57,13 @@ enum OrderCancellationReason {
   Other: "other",
 }
 
+enum OrderStatus {
+  Open: "open",
+  Canceled: "canceled",
+  Closed: "closed",
+}
+
+/** A customer commitment to purchase goods, which a customer can cancel and view by status. */
 model Order {
   orderNumber: string;
   customerReference?: string;
@@ -47,6 +75,7 @@ model Order {
   placedAt: utcDateTime;
 }
 
+/** A product variant and quantity included as part of an Order. */
 model OrderLine {
   productReference: string;
   variantReference: string;
@@ -56,6 +85,7 @@ model OrderLine {
   unitPrice: int64;
 }
 
+/** The delivery address recorded for an Order. */
 model OrderAddress {
   recipient: string;
   addressLine1: string;
@@ -64,10 +94,4 @@ model OrderAddress {
   region?: string;
   postalCode?: string;
   country: string;
-}
-
-enum OrderStatus {
-  Open: "open",
-  Canceled: "canceled",
-  Closed: "closed",
 }

@@ -12,7 +12,7 @@ const event: EventContract = #{
   response: #{
     enabled: false,
     statusCode: 200,
-    body: "{}",
+    body: "{\"orderNumber\":\"ORD-1001\",\"status\":\"closed\"}",
   },
 };
 
@@ -20,10 +20,17 @@ model EventEnvelope {
   specversion: string = "1.0";
   id: string;
   type: string = "Order.OrderClosed";
-  source: string = "/orders";
+  source: string;
   data: EventData;
 }
 
 model EventData {
-  orderReference: string;
+  orderNumber: string;
+  status: OrderStatus;
+}
+
+enum OrderStatus {
+  Open: "open",
+  Canceled: "canceled",
+  Closed: "closed",
 }

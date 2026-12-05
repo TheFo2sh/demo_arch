@@ -14,9 +14,10 @@ const policy: PolicyRules = #{
       event: "d318b2af-31cf-40a7-a8d3-e6a914bed26b",
       rules: #[
         #{
-          id: "033e9888-0f4a-4709-b7d2-574501389946",
+          id: "1c13c8b2-2db1-4ce7-8343-fd0c0f23ef1d",
           command: "87bb4d5e-855b-4889-bddf-899bfb83e87e",
           commandName: "VoidAuthorization",
+          description: "When a payment is canceled, void its provider authorization.",
         },
       ],
     },

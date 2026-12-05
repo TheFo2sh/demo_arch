@@ -12,7 +12,7 @@ const event: EventContract = #{
   response: #{
     enabled: false,
     statusCode: 200,
-    body: "{}",
+    body: "{\"reservation\":{\"variantReference\":\"VAR-1001\",\"locationReference\":\"LOC-1\",\"reference\":\"RES-1001\",\"quantity\":1,\"status\":\"released\"}}",
   },
 };
 
@@ -20,7 +20,7 @@ model EventEnvelope {
   specversion: string = "1.0";
   id: string;
   type: string = "Inventory.StockReservationReleased";
-  source: string = "/inventory/reservations";
+  source: string;
   data: EventData;
 }
 
@@ -28,6 +28,7 @@ model EventData {
   reservation: StockReservation;
 }
 
+/** A reservation of a quantity of a product variant at a location that can be released, consumed, or expire. */
 model StockReservation {
   variantReference: string;
   locationReference: string;

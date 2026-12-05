@@ -10,9 +10,9 @@ const event: EventContract = #{
   language: "d140fb9e-92b7-47f2-b40c-e5675360ed19",
   languageName: "Order",
   response: #{
-    enabled: false,
+    enabled: true,
     statusCode: 200,
-    body: "{}",
+    body: "{\"order\":{\"orderNumber\":\"ORD-1001\",\"lines\":[],\"shippingAddress\":{\"recipient\":\"Ava Smith\",\"addressLine1\":\"1 Main Street\",\"city\":\"London\",\"country\":\"GB\"},\"totalAmount\":10000,\"currency\":\"USD\",\"status\":\"canceled\",\"placedAt\":\"2025-01-15T10:00:00Z\"},\"reason\":\"requested_by_customer\",\"paymentStatus\":\"authorized\",\"reservations\":[{\"reference\":\"RES-1001\"}]}",
   },
 };
 
@@ -20,15 +20,32 @@ model EventEnvelope {
   specversion: string = "1.0";
   id: string;
   type: string = "Order.OrderCanceled";
-  source: string = "/orders";
+  source: string;
   data: EventData;
 }
 
 model EventData {
   order: Order;
   reason: OrderCancellationReason;
+  paymentStatus: PaymentStatus;
+  reservations: ReservationReference[];
 }
 
+model ReservationReference {
+  reference: string;
+}
+
+enum PaymentStatus {
+  Pending: "pending",
+  Authorized: "authorized",
+  Captured: "captured",
+  PartiallyRefunded: "partially_refunded",
+  Refunded: "refunded",
+  Failed: "failed",
+  Canceled: "canceled",
+}
+
+/** A customer commitment to purchase goods, which a customer can cancel and view by status. */
 model Order {
   orderNumber: string;
   customerReference?: string;
@@ -47,6 +64,7 @@ enum OrderCancellationReason {
   Other: "other",
 }
 
+/** A product variant and quantity included as part of an Order. */
 model OrderLine {
   productReference: string;
   variantReference: string;
@@ -56,6 +74,7 @@ model OrderLine {
   unitPrice: int64;
 }
 
+/** The delivery address recorded for an Order. */
 model OrderAddress {
   recipient: string;
   addressLine1: string;

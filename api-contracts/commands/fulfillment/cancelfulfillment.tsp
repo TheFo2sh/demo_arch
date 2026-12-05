@@ -12,16 +12,18 @@ const command: CommandContract = #{
   rest: #{
     enabled: false,
     method: "POST",
-    url: "",
+    url: "/fulfillments/{orderReference}/cancel",
   },
 };
 
 model input {
-  fulfillmentReference: string;
+  orderReference: string;
   reason: FulfillmentCancellationReason;
 }
 
-model computed {}
+model computed {
+  status: FulfillmentStatus;
+}
 
 model output {
   fulfillment: Fulfillment;
@@ -35,6 +37,14 @@ enum FulfillmentCancellationReason {
   Other: "other",
 }
 
+enum FulfillmentStatus {
+  Preparing: "preparing",
+  Shipped: "shipped",
+  Delivered: "delivered",
+  Canceled: "canceled",
+}
+
+/** The preparation and delivery of items from a customer order. */
 model Fulfillment {
   orderReference: string;
   lines: FulfillmentLine[];
@@ -45,14 +55,8 @@ model Fulfillment {
   deliveredAt?: utcDateTime;
 }
 
+/** A quantity from an order line included in a Fulfillment. */
 model FulfillmentLine {
   orderLineReference: string;
   quantity: int32;
-}
-
-enum FulfillmentStatus {
-  Preparing: "preparing",
-  Shipped: "shipped",
-  Delivered: "delivered",
-  Canceled: "canceled",
 }

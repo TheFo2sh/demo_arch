@@ -12,7 +12,7 @@ const event: EventContract = #{
   response: #{
     enabled: false,
     statusCode: 200,
-    body: "{}",
+    body: "{\"fulfillment\":{\"orderReference\":\"ORD-1001\",\"lines\":[],\"status\":\"canceled\"},\"reason\":\"order_canceled\"}",
   },
 };
 
@@ -20,7 +20,7 @@ model EventEnvelope {
   specversion: string = "1.0";
   id: string;
   type: string = "Fulfillment.FulfillmentCanceled";
-  source: string = "/fulfillments";
+  source: string;
   data: EventData;
 }
 
@@ -29,6 +29,7 @@ model EventData {
   reason: FulfillmentCancellationReason;
 }
 
+/** The preparation and delivery of items from a customer order. */
 model Fulfillment {
   orderReference: string;
   lines: FulfillmentLine[];
@@ -45,6 +46,7 @@ enum FulfillmentCancellationReason {
   Other: "other",
 }
 
+/** A quantity from an order line included in a Fulfillment. */
 model FulfillmentLine {
   orderLineReference: string;
   quantity: int32;

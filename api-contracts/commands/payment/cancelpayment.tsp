@@ -12,19 +12,25 @@ const command: CommandContract = #{
   rest: #{
     enabled: true,
     method: "POST",
-    url: "/payments/cancel",
+    url: "/payments/{orderReference}/cancel",
   },
+  restDecidedBy: "ai",
 };
 
 model input {
-  paymentId: string;
+  orderReference: string;
   reason?: PaymentCancellationReason;
 }
 
-model computed {}
+model computed {
+  status: PaymentStatus;
+  providerReference: string;
+}
 
 model output {
+  orderReference: string;
   payment: Payment;
+  providerReference: string;
 }
 
 model `context` {}
@@ -33,17 +39,6 @@ enum PaymentCancellationReason {
   RequestedByPayer: "requested_by_payer",
   Duplicate: "duplicate",
   Fraud: "fraud",
-}
-
-model Payment {
-  amount: int64;
-  currency: string;
-  status: PaymentStatus;
-  orderReference?: string;
-  paymentMethod?: PaymentMethod;
-  attempts: PaymentAttempt[];
-  capturedAmount: int64;
-  cancellationReason?: PaymentCancellationReason;
 }
 
 enum PaymentStatus {
@@ -56,11 +51,25 @@ enum PaymentStatus {
   Canceled: "canceled",
 }
 
+/** A customer payment that may be authorized, captured, canceled, or refunded. */
+model Payment {
+  amount: int64;
+  currency: string;
+  status: PaymentStatus;
+  orderReference?: string;
+  paymentMethod?: PaymentMethod;
+  attempts: PaymentAttempt[];
+  capturedAmount: int64;
+  cancellationReason?: PaymentCancellationReason;
+}
+
+/** The type and optional display name of the method used for a Payment. */
 model PaymentMethod {
   type: PaymentMethodType;
   displayName?: string;
 }
 
+/** A recorded attempt to process a Payment. */
 model PaymentAttempt {
   paymentId: string;
   amount: int64;

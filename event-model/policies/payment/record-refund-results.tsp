@@ -14,9 +14,10 @@ const policy: PolicyRules = #{
       event: "c2a7ba82-9886-45cb-b944-32f2d2b5417d",
       rules: #[
         #{
-          id: "f6295ff3-9d26-4514-820e-78495d039a1d",
+          id: "83e98184-0e18-4772-8ab7-f190d1195672",
           command: "81859837-4af9-4862-b1f7-3aabdd55d31a",
           commandName: "RecordRefund",
+          description: "When the provider refunds a charge, record the refund as succeeded.",
         },
       ],
     },
@@ -24,9 +25,10 @@ const policy: PolicyRules = #{
       event: "f5f255f5-16a1-4953-8b8f-52403fff4830",
       rules: #[
         #{
-          id: "eab81deb-3323-411a-ae49-03bb4d6f57e2",
+          id: "2df86d28-2d45-4f23-95ae-1545236d7db1",
           command: "81859837-4af9-4862-b1f7-3aabdd55d31a",
           commandName: "RecordRefund",
+          description: "When the provider declines a refund, record the refund as failed.",
         },
       ],
     },

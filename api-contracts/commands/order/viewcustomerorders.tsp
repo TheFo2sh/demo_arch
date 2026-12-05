@@ -12,50 +12,26 @@ const command: CommandContract = #{
   rest: #{
     enabled: true,
     method: "GET",
-    url: "/customers/{customerReference}/orders",
+    url: "/orders",
   },
+  restDecidedBy: "ai",
 };
 
 model input {
-  customerReference: string;
+  orderNumber: string;
 }
 
 model computed {}
 
 model output {
-  orders: Order[];
+  order: OrderStatusView;
 }
 
 model `context` {}
 
-model Order {
+model OrderStatusView {
   orderNumber: string;
-  customerReference?: string;
-  lines: OrderLine[];
-  shippingAddress: OrderAddress;
-  totalAmount: int64;
-  currency: string;
   status: OrderStatus;
-  placedAt: utcDateTime;
-}
-
-model OrderLine {
-  productReference: string;
-  variantReference: string;
-  productTitle: string;
-  sku?: string;
-  quantity: int32;
-  unitPrice: int64;
-}
-
-model OrderAddress {
-  recipient: string;
-  addressLine1: string;
-  addressLine2?: string;
-  city: string;
-  region?: string;
-  postalCode?: string;
-  country: string;
 }
 
 enum OrderStatus {

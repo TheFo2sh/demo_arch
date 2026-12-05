@@ -10,9 +10,9 @@ const event: EventContract = #{
   language: "8b3606a6-779d-44ba-8bb6-853907d5ad14",
   languageName: "Payment",
   response: #{
-    enabled: false,
+    enabled: true,
     statusCode: 200,
-    body: "{}",
+    body: "{\"charge\":{\"paymentId\":\"PAY-1001\",\"providerReference\":\"CHG-1001\",\"amount\":10000,\"currency\":\"USD\",\"capturedAmount\":10000,\"refundedAmount\":0,\"status\":\"captured\"},\"paymentId\":\"PAY-1001\",\"amount\":10000,\"declineReason\":\"Refund window expired\"}",
   },
 };
 
@@ -20,17 +20,18 @@ model EventEnvelope {
   specversion: string = "1.0";
   id: string;
   type: string = "Payment.RefundDeclined";
-  source: string = "/charges";
+  source: string;
   data: EventData;
 }
 
 model EventData {
   charge: Charge;
-  refundId: string;
+  paymentId: string;
+  amount: int64;
   declineReason?: string;
 }
 
-/** The provider's own record of an authorization on a payment method - what it authorizes, captures, refunds and voids. */
+/** The provider's own record of an authorization on a payment method, including what it authorizes, captures, refunds, and voids. */
 model Charge {
   paymentId: string;
   providerReference: string;
