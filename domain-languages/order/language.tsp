@@ -1,11 +1,11 @@
-// m1spec-artifact: domainLanguage d140fb9e-92b7-47f2-b40c-e5675360ed19
+// m1spec-artifact: domainLanguage b6645ef9-d874-4044-b1e7-e5fd820fad72
 import "../../m1spec/main.tsp";
 
 using M1Spec;
 
 /** The domain language "Order". */
 const domainLanguage: DomainLanguage = #{
-  id: "d140fb9e-92b7-47f2-b40c-e5675360ed19",
+  id: "b6645ef9-d874-4044-b1e7-e5fd820fad72",
   name: "Order",
   description: "Recording and managing customer commitments to purchase goods.",
   icon: "/iconify/mdi/clipboard-list-outline.svg",

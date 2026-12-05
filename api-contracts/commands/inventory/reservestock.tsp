@@ -1,4 +1,4 @@
-// m1spec-artifact: command 7d1d580d-ad87-4600-a420-422f5ba91f4b/51a18650-4d06-4c10-be53-a1945a2082cf
+// m1spec-artifact: command 73b46ca1-532f-4b67-bdf5-60b0a0273621/51a18650-4d06-4c10-be53-a1945a2082cf
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,13 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "51a18650-4d06-4c10-be53-a1945a2082cf",
   name: "ReserveStock",
-  language: "7d1d580d-ad87-4600-a420-422f5ba91f4b",
+  language: "73b46ca1-532f-4b67-bdf5-60b0a0273621",
   languageName: "Inventory",
   rest: #{
     enabled: false,
     method: "POST",
     url: "",
   },
+  restDecidedBy: "user",
 };
 
 model input {

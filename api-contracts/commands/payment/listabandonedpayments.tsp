@@ -1,4 +1,4 @@
-// m1spec-artifact: command 8b3606a6-779d-44ba-8bb6-853907d5ad14/b190502f-6d8c-4039-bcb9-51a63c3e1f78
+// m1spec-artifact: command de1bf796-63df-48fe-b3ee-1888f29aa8aa/b190502f-6d8c-4039-bcb9-51a63c3e1f78
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,13 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "b190502f-6d8c-4039-bcb9-51a63c3e1f78",
   name: "ListAbandonedPayments",
-  language: "8b3606a6-779d-44ba-8bb6-853907d5ad14",
+  language: "de1bf796-63df-48fe-b3ee-1888f29aa8aa",
   languageName: "Payment",
   rest: #{
     enabled: true,
     method: "GET",
     url: "/payments/abandoned",
   },
+  restDecidedBy: "user",
 };
 
 model input {

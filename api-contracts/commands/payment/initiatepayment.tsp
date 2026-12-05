@@ -1,4 +1,4 @@
-// m1spec-artifact: command 8b3606a6-779d-44ba-8bb6-853907d5ad14/c71e54e6-9bc2-4650-809d-a2ec8774166f
+// m1spec-artifact: command de1bf796-63df-48fe-b3ee-1888f29aa8aa/c71e54e6-9bc2-4650-809d-a2ec8774166f
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,13 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "c71e54e6-9bc2-4650-809d-a2ec8774166f",
   name: "InitiatePayment",
-  language: "8b3606a6-779d-44ba-8bb6-853907d5ad14",
+  language: "de1bf796-63df-48fe-b3ee-1888f29aa8aa",
   languageName: "Payment",
   rest: #{
     enabled: true,
     method: "POST",
     url: "/payments",
   },
+  restDecidedBy: "user",
 };
 
 model input {

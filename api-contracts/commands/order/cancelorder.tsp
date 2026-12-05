@@ -1,4 +1,4 @@
-// m1spec-artifact: command d140fb9e-92b7-47f2-b40c-e5675360ed19/3f82318c-9140-4fea-ac41-21290be41c1f
+// m1spec-artifact: command b6645ef9-d874-4044-b1e7-e5fd820fad72/3f82318c-9140-4fea-ac41-21290be41c1f
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,14 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "3f82318c-9140-4fea-ac41-21290be41c1f",
   name: "CancelOrder",
-  language: "d140fb9e-92b7-47f2-b40c-e5675360ed19",
+  language: "b6645ef9-d874-4044-b1e7-e5fd820fad72",
   languageName: "Order",
   rest: #{
     enabled: true,
     method: "POST",
     url: "/orders/{orderNumber}/cancel",
   },
-  restDecidedBy: "ai",
+  restDecidedBy: "user",
 };
 
 model input {

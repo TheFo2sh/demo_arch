@@ -1,4 +1,4 @@
-// m1spec-artifact: command d140fb9e-92b7-47f2-b40c-e5675360ed19/6720db30-8bc4-4766-9708-ef26f3fdb697
+// m1spec-artifact: command b6645ef9-d874-4044-b1e7-e5fd820fad72/6720db30-8bc4-4766-9708-ef26f3fdb697
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,14 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "6720db30-8bc4-4766-9708-ef26f3fdb697",
   name: "ViewCustomerOrders",
-  language: "d140fb9e-92b7-47f2-b40c-e5675360ed19",
+  language: "b6645ef9-d874-4044-b1e7-e5fd820fad72",
   languageName: "Order",
   rest: #{
     enabled: true,
     method: "GET",
     url: "/orders",
   },
-  restDecidedBy: "ai",
+  restDecidedBy: "user",
 };
 
 model input {

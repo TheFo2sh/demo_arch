@@ -1,4 +1,4 @@
-// m1spec-artifact: command 8b3606a6-779d-44ba-8bb6-853907d5ad14/ab32ebe2-ce99-4cdc-8e5c-54906baf150e
+// m1spec-artifact: command de1bf796-63df-48fe-b3ee-1888f29aa8aa/ab32ebe2-ce99-4cdc-8e5c-54906baf150e
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,13 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "ab32ebe2-ce99-4cdc-8e5c-54906baf150e",
   name: "RecordAuthorization",
-  language: "8b3606a6-779d-44ba-8bb6-853907d5ad14",
+  language: "de1bf796-63df-48fe-b3ee-1888f29aa8aa",
   languageName: "Payment",
   rest: #{
     enabled: true,
     method: "POST",
     url: "/payments/record-authorization",
   },
+  restDecidedBy: "user",
 };
 
 model input {

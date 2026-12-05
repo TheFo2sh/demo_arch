@@ -1,4 +1,4 @@
-// m1spec-artifact: command 1182cf38-fd3c-4780-b718-8865b1e88e2d/653488cb-417e-4efc-b2f4-4cb6f3fbb769
+// m1spec-artifact: command 2516ebaa-2109-4646-b1cc-a0e2941e2509/653488cb-417e-4efc-b2f4-4cb6f3fbb769
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,13 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "653488cb-417e-4efc-b2f4-4cb6f3fbb769",
   name: "CancelFulfillment",
-  language: "1182cf38-fd3c-4780-b718-8865b1e88e2d",
+  language: "2516ebaa-2109-4646-b1cc-a0e2941e2509",
   languageName: "Fulfillment",
   rest: #{
     enabled: false,
     method: "POST",
     url: "/fulfillments/{orderReference}/cancel",
   },
+  restDecidedBy: "user",
 };
 
 model input {

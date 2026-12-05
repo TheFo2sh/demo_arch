@@ -1,4 +1,4 @@
-// m1spec-artifact: event 1182cf38-fd3c-4780-b718-8865b1e88e2d/86f64413-8e88-4d8e-b5c6-808a0d1a8207
+// m1spec-artifact: event 2516ebaa-2109-4646-b1cc-a0e2941e2509/86f64413-8e88-4d8e-b5c6-808a0d1a8207
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const event: EventContract = #{
   id: "86f64413-8e88-4d8e-b5c6-808a0d1a8207",
   name: "FulfillmentDelivered",
-  language: "1182cf38-fd3c-4780-b718-8865b1e88e2d",
+  language: "2516ebaa-2109-4646-b1cc-a0e2941e2509",
   languageName: "Fulfillment",
   response: #{
     enabled: false,

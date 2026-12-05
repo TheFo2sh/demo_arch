@@ -16,18 +16,11 @@ This repository describes the demo domain through its domain languages and archi
 
 ## Systems and their APIs
 
-- **OrderManagementService** — [main.tsp](api-contracts/systems/ordermanagementservice/main.tsp)
-  - `POST /orders/{orderNumber}/cancel` — CancelOrder
-  - `GET /orders` — ViewCustomerOrders
+- **OrderManagementService**
 - **FulfillmentService**
 - **InventoryService**
-- **PaymentService** — [main.tsp](api-contracts/systems/paymentservice/main.tsp)
-  - `POST /payments/{orderReference}/cancel` — CancelPayment
-  - `POST /payments/{orderReference}/refund` — RefundPayment
-  - `POST /refunds/{paymentId}/record-result` — RecordRefund
-- **PaymentProvider** — [main.tsp](api-contracts/systems/paymentprovider/main.tsp)
-  - `POST /charges/{providerReference}/void` — VoidAuthorization
-  - `POST /charges/{providerReference}/refund` — RefundCharge
+- **PaymentService**
+- **PaymentProvider**
 
 ## Repository layout
 

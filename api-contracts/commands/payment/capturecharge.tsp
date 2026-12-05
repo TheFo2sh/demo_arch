@@ -1,4 +1,4 @@
-// m1spec-artifact: command 8b3606a6-779d-44ba-8bb6-853907d5ad14/ae26bb25-83f7-422c-b75c-d294cd7e5b5a
+// m1spec-artifact: command de1bf796-63df-48fe-b3ee-1888f29aa8aa/ae26bb25-83f7-422c-b75c-d294cd7e5b5a
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,13 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "ae26bb25-83f7-422c-b75c-d294cd7e5b5a",
   name: "CaptureCharge",
-  language: "8b3606a6-779d-44ba-8bb6-853907d5ad14",
+  language: "de1bf796-63df-48fe-b3ee-1888f29aa8aa",
   languageName: "Payment",
   rest: #{
     enabled: true,
     method: "POST",
     url: "/charges/capture",
   },
+  restDecidedBy: "user",
 };
 
 model input {

@@ -1,4 +1,4 @@
-// m1spec-artifact: command 8b3606a6-779d-44ba-8bb6-853907d5ad14/9a8468d1-9b9b-48dd-a4fe-c6d396666a36
+// m1spec-artifact: command de1bf796-63df-48fe-b3ee-1888f29aa8aa/9a8468d1-9b9b-48dd-a4fe-c6d396666a36
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,14 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "9a8468d1-9b9b-48dd-a4fe-c6d396666a36",
   name: "RefundCharge",
-  language: "8b3606a6-779d-44ba-8bb6-853907d5ad14",
+  language: "de1bf796-63df-48fe-b3ee-1888f29aa8aa",
   languageName: "Payment",
   rest: #{
     enabled: true,
     method: "POST",
     url: "/charges/{providerReference}/refund",
   },
-  restDecidedBy: "ai",
+  restDecidedBy: "user",
 };
 
 model input {

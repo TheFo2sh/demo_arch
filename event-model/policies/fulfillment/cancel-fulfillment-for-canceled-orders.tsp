@@ -1,4 +1,4 @@
-// m1spec-artifact: policy 1182cf38-fd3c-4780-b718-8865b1e88e2d/933a6a0d-37f3-457d-9c1a-8989e14f826d
+// m1spec-artifact: policy 2516ebaa-2109-4646-b1cc-a0e2941e2509/933a6a0d-37f3-457d-9c1a-8989e14f826d
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const policy: PolicyRules = #{
   id: "933a6a0d-37f3-457d-9c1a-8989e14f826d",
   name: "Cancel fulfillment for canceled orders",
-  language: "1182cf38-fd3c-4780-b718-8865b1e88e2d",
+  language: "2516ebaa-2109-4646-b1cc-a0e2941e2509",
   languageName: "Fulfillment",
   reactions: #[
     #{

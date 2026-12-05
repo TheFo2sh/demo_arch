@@ -1,4 +1,4 @@
-// m1spec-artifact: event 8b3606a6-779d-44ba-8bb6-853907d5ad14/2249075a-6f33-42db-b409-b08f23842faf
+// m1spec-artifact: event de1bf796-63df-48fe-b3ee-1888f29aa8aa/2249075a-6f33-42db-b409-b08f23842faf
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const event: EventContract = #{
   id: "2249075a-6f33-42db-b409-b08f23842faf",
   name: "RefundSucceeded",
-  language: "8b3606a6-779d-44ba-8bb6-853907d5ad14",
+  language: "de1bf796-63df-48fe-b3ee-1888f29aa8aa",
   languageName: "Payment",
   response: #{
     enabled: true,

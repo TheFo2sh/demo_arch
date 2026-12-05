@@ -1,4 +1,4 @@
-// m1spec-artifact: command 8b3606a6-779d-44ba-8bb6-853907d5ad14/81859837-4af9-4862-b1f7-3aabdd55d31a
+// m1spec-artifact: command de1bf796-63df-48fe-b3ee-1888f29aa8aa/81859837-4af9-4862-b1f7-3aabdd55d31a
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,14 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "81859837-4af9-4862-b1f7-3aabdd55d31a",
   name: "RecordRefund",
-  language: "8b3606a6-779d-44ba-8bb6-853907d5ad14",
+  language: "de1bf796-63df-48fe-b3ee-1888f29aa8aa",
   languageName: "Payment",
   rest: #{
     enabled: true,
     method: "POST",
     url: "/refunds/{paymentId}/record-result",
   },
-  restDecidedBy: "ai",
+  restDecidedBy: "user",
 };
 
 model input {

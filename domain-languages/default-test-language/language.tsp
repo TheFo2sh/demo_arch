@@ -1,11 +1,11 @@
-// m1spec-artifact: domainLanguage d3ba0743-62e4-4d12-b1d5-6160ae0e1797
+// m1spec-artifact: domainLanguage a38b13ae-51a8-4026-b61d-8a224cc3cb5c
 import "../../m1spec/main.tsp";
 
 using M1Spec;
 
 /** The domain language "Default test Language". */
 const domainLanguage: DomainLanguage = #{
-  id: "d3ba0743-62e4-4d12-b1d5-6160ae0e1797",
+  id: "a38b13ae-51a8-4026-b61d-8a224cc3cb5c",
   name: "Default test Language",
   workObjects: #[
     #{
