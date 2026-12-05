@@ -13,16 +13,19 @@ const domainLanguage: DomainLanguage = #{
     #{
       id: "21e58e27-7cc8-4d43-ada6-1438017373f6",
       name: "Order",
+      description: "A customer commitment to purchase goods, which a customer can cancel and view by status.",
       icon: "/iconify/mdi/clipboard-list-outline.svg",
     },
     #{
       id: "0c44acd4-9f0f-4f7a-8054-df208f558e96",
       name: "OrderLine",
+      description: "A product variant and quantity included as part of an Order.",
       icon: "/iconify/mdi/package-variant-closed.svg",
     },
     #{
       id: "537e4f2e-16bd-4f82-a804-3d71923fa230",
       name: "OrderAddress",
+      description: "The delivery address recorded for an Order.",
       icon: "/iconify/mdi/map-marker-outline.svg",
     },
   ],

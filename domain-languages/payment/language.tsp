@@ -13,27 +13,31 @@ const domainLanguage: DomainLanguage = #{
     #{
       id: "ae237997-1113-4fd8-89c7-0f1114136289",
       name: "Payment",
+      description: "A customer payment that may be authorized, captured, canceled, or refunded.",
       icon: "/iconify/mdi/credit-card-clock-outline.svg",
     },
     #{
       id: "b15cf9e9-7f21-4e79-bb67-cf2ffcfd1993",
       name: "PaymentMethod",
+      description: "The type and optional display name of the method used for a Payment.",
       icon: "/iconify/mdi/credit-card-outline.svg",
     },
     #{
       id: "09fe9f5c-2b0a-4341-8001-8c7e0a9679da",
       name: "PaymentAttempt",
+      description: "A recorded attempt to process a Payment.",
       icon: "/iconify/mdi/swap-horizontal-circle-outline.svg",
     },
     #{
       id: "faff01fc-36df-4686-b3a2-0178197c1649",
       name: "Refund",
+      description: "A requested or recorded repayment of money for a Payment.",
       icon: "/iconify/mdi/cash-refund.svg",
     },
     #{
       id: "94a987cf-1edc-4570-bd49-0f924f4a3672",
       name: "Charge",
-      description: "The provider's own record of an authorization on a payment method - what it authorizes, captures, refunds and voids.",
+      description: "The provider's own record of an authorization on a payment method, including what it authorizes, captures, refunds, and voids.",
       icon: "/iconify/mdi/bank-outline.svg",
     },
   ],

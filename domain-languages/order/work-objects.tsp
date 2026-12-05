@@ -9,6 +9,7 @@ const workObjects: WorkObjectSchema = #{
   languageName: "Order",
 };
 
+/** A customer commitment to purchase goods, which a customer can cancel and view by status. */
 @workObject("21e58e27-7cc8-4d43-ada6-1438017373f6")
 @icon("/iconify/mdi/clipboard-list-outline.svg")
 model Order {
@@ -22,6 +23,7 @@ model Order {
   placedAt: utcDateTime;
 }
 
+/** A product variant and quantity included as part of an Order. */
 @workObject("0c44acd4-9f0f-4f7a-8054-df208f558e96")
 @icon("/iconify/mdi/package-variant-closed.svg")
 model OrderLine {
@@ -33,6 +35,7 @@ model OrderLine {
   unitPrice: int64;
 }
 
+/** The delivery address recorded for an Order. */
 @workObject("537e4f2e-16bd-4f82-a804-3d71923fa230")
 @icon("/iconify/mdi/map-marker-outline.svg")
 model OrderAddress {
