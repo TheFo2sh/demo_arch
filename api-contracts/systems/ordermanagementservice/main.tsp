@@ -61,8 +61,8 @@ model CancelOrder200Response {
 }
 
 @tag("OrderManagementService")
-@tag("domainStoryId:dfe4d1ff-a920-4f9d-9e33-c933c2610819")
-@tag("domainLanguageId:6a5cecc2-b92a-4caf-9f3a-7bc09694449e")
+@tag("domainStoryId:4f8fa57e-cdfd-4769-b80e-86c83174432e")
+@tag("domainLanguageId:aadddaec-8517-4722-bfec-47f5bb0b1c14")
 @tag("type:command")
 @tag("source:CancelOrder")
 @route("/orders/{orderId}/cancel")
@@ -78,8 +78,8 @@ model ViewCustomerOrdersOutput {
 }
 
 @tag("OrderManagementService")
-@tag("domainStoryId:dfe4d1ff-a920-4f9d-9e33-c933c2610819")
-@tag("domainLanguageId:6a5cecc2-b92a-4caf-9f3a-7bc09694449e")
+@tag("domainStoryId:4f8fa57e-cdfd-4769-b80e-86c83174432e")
+@tag("domainLanguageId:aadddaec-8517-4722-bfec-47f5bb0b1c14")
 @tag("type:command")
 @tag("source:ViewCustomerOrders")
 @route("/orders")

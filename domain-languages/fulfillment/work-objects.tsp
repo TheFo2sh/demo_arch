@@ -1,11 +1,11 @@
-// m1spec-artifact: workObjects 9fbb5969-0a21-492c-aa77-1c39cfacb8dd
+// m1spec-artifact: workObjects 948e685f-70b3-440d-a72a-203aec7f5e82
 import "../../m1spec/main.tsp";
 
 using M1Spec;
 
 /** The work objects of the domain language "Fulfillment", as TypeSpec models. */
 const workObjects: WorkObjectSchema = #{
-  language: "9fbb5969-0a21-492c-aa77-1c39cfacb8dd",
+  language: "948e685f-70b3-440d-a72a-203aec7f5e82",
   languageName: "Fulfillment",
 };
 

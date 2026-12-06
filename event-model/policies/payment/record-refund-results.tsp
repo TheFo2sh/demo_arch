@@ -1,4 +1,4 @@
-// m1spec-artifact: policy 188e5774-97f1-48ee-b34e-2386843ad653/abbc011f-a80f-43e7-9b65-e9737b8b4253
+// m1spec-artifact: policy 3f38fba9-df90-4e90-a85c-f90a2f9008ec/abbc011f-a80f-43e7-9b65-e9737b8b4253
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const policy: PolicyRules = #{
   id: "abbc011f-a80f-43e7-9b65-e9737b8b4253",
   name: "Record refund results",
-  language: "188e5774-97f1-48ee-b34e-2386843ad653",
+  language: "3f38fba9-df90-4e90-a85c-f90a2f9008ec",
   languageName: "Payment",
   reactions: #[
     #{

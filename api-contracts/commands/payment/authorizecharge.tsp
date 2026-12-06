@@ -1,4 +1,4 @@
-// m1spec-artifact: command 188e5774-97f1-48ee-b34e-2386843ad653/c8145aa6-09fd-44dd-9178-f6b22858b6bc
+// m1spec-artifact: command 3f38fba9-df90-4e90-a85c-f90a2f9008ec/c8145aa6-09fd-44dd-9178-f6b22858b6bc
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const command: CommandContract = #{
   id: "c8145aa6-09fd-44dd-9178-f6b22858b6bc",
   name: "AuthorizeCharge",
-  language: "188e5774-97f1-48ee-b34e-2386843ad653",
+  language: "3f38fba9-df90-4e90-a85c-f90a2f9008ec",
   languageName: "Payment",
   rest: #{
     enabled: true,

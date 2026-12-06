@@ -1,11 +1,11 @@
-// m1spec-artifact: domainLanguage 188e5774-97f1-48ee-b34e-2386843ad653
+// m1spec-artifact: domainLanguage 3f38fba9-df90-4e90-a85c-f90a2f9008ec
 import "../../m1spec/main.tsp";
 
 using M1Spec;
 
 /** The domain language "Payment". */
 const domainLanguage: DomainLanguage = #{
-  id: "188e5774-97f1-48ee-b34e-2386843ad653",
+  id: "3f38fba9-df90-4e90-a85c-f90a2f9008ec",
   name: "Payment",
   description: "Authorizing, capturing, and refunding customer payments.",
   icon: "/iconify/mdi/credit-card-plus-outline.svg",

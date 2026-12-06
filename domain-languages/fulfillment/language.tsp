@@ -1,11 +1,11 @@
-// m1spec-artifact: domainLanguage 9fbb5969-0a21-492c-aa77-1c39cfacb8dd
+// m1spec-artifact: domainLanguage 948e685f-70b3-440d-a72a-203aec7f5e82
 import "../../m1spec/main.tsp";
 
 using M1Spec;
 
 /** The domain language "Fulfillment". */
 const domainLanguage: DomainLanguage = #{
-  id: "9fbb5969-0a21-492c-aa77-1c39cfacb8dd",
+  id: "948e685f-70b3-440d-a72a-203aec7f5e82",
   name: "Fulfillment",
   description: "Preparing, shipping, and delivering items from customer orders.",
   icon: "/iconify/mdi/truck-delivery-outline.svg",

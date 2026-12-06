@@ -1,4 +1,4 @@
-// m1spec-artifact: event 6a5cecc2-b92a-4caf-9f3a-7bc09694449e/86779b50-4b7a-4841-a2c7-d3397d2098c0
+// m1spec-artifact: event aadddaec-8517-4722-bfec-47f5bb0b1c14/86779b50-4b7a-4841-a2c7-d3397d2098c0
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const event: EventContract = #{
   id: "86779b50-4b7a-4841-a2c7-d3397d2098c0",
   name: "OrderClosed",
-  language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
+  language: "aadddaec-8517-4722-bfec-47f5bb0b1c14",
   languageName: "Order",
   response: #{
     enabled: false,

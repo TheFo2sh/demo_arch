@@ -1,4 +1,4 @@
-// m1spec-artifact: command ca80cc28-e3d5-4d38-8fed-a88de86b4ebb/3b4c7ffc-ce2e-44f6-93fd-1a0025de9100
+// m1spec-artifact: command b0619dc4-8ffa-460f-9b72-210378ff7625/3b4c7ffc-ce2e-44f6-93fd-1a0025de9100
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const command: CommandContract = #{
   id: "3b4c7ffc-ce2e-44f6-93fd-1a0025de9100",
   name: "ViewStockLevels",
-  language: "ca80cc28-e3d5-4d38-8fed-a88de86b4ebb",
+  language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
   languageName: "Inventory",
   rest: #{
     enabled: true,

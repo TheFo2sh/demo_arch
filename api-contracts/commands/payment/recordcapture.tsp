@@ -1,4 +1,4 @@
-// m1spec-artifact: command 188e5774-97f1-48ee-b34e-2386843ad653/f20d3817-8b18-4b0d-85ee-0887022ad649
+// m1spec-artifact: command 3f38fba9-df90-4e90-a85c-f90a2f9008ec/f20d3817-8b18-4b0d-85ee-0887022ad649
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const command: CommandContract = #{
   id: "f20d3817-8b18-4b0d-85ee-0887022ad649",
   name: "RecordCapture",
-  language: "188e5774-97f1-48ee-b34e-2386843ad653",
+  language: "3f38fba9-df90-4e90-a85c-f90a2f9008ec",
   languageName: "Payment",
   rest: #{
     enabled: true,

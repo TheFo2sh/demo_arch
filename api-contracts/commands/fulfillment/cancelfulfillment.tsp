@@ -1,4 +1,4 @@
-// m1spec-artifact: command 9fbb5969-0a21-492c-aa77-1c39cfacb8dd/653488cb-417e-4efc-b2f4-4cb6f3fbb769
+// m1spec-artifact: command 948e685f-70b3-440d-a72a-203aec7f5e82/653488cb-417e-4efc-b2f4-4cb6f3fbb769
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const command: CommandContract = #{
   id: "653488cb-417e-4efc-b2f4-4cb6f3fbb769",
   name: "CancelFulfillment",
-  language: "9fbb5969-0a21-492c-aa77-1c39cfacb8dd",
+  language: "948e685f-70b3-440d-a72a-203aec7f5e82",
   languageName: "Fulfillment",
   rest: #{
     enabled: false,
