@@ -38,7 +38,7 @@ const domainLanguage: DomainLanguage = #{
     #{
       id: "94a987cf-1edc-4570-bd49-0f924f4a3672",
       name: "Charge",
-      description: "The provider's own record of an authorization on a payment method, including what it authorizes, captures, refunds, and voids.",
+      description: "The provider's record of an authorization on a payment method, including authorization, capture, refund, and void activity.",
       icon: "/iconify/mdi/bank-outline.svg",
     },
   ],

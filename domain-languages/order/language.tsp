@@ -14,7 +14,7 @@ const domainLanguage: DomainLanguage = #{
     #{
       id: "21e58e27-7cc8-4d43-ada6-1438017373f6",
       name: "Order",
-      description: "A customer commitment to purchase goods, which a customer can cancel and view by status.",
+      description: "A customer commitment to purchase goods, which the customer can cancel and view by status.",
       icon: "/iconify/mdi/clipboard-list-outline.svg",
     },
     #{
