@@ -18,24 +18,37 @@ const command: CommandContract = #{
 };
 
 model input {
-  orderNumber: string;
+  orderId: string;
 }
 
 model computed {}
 
 model output {
-  order: OrderStatusView;
+  order: Order;
 }
 
 model `context` {}
 
-model OrderStatusView {
-  orderNumber: string;
+/** A customer commitment to purchase goods, which the customer can cancel and view by status. */
+model Order {
+  @format("uuid") orderId: string;
+  customerId: string;
+  orderLines: OrderLine[];
+  deliveryAddress: OrderAddress;
   status: OrderStatus;
 }
 
+/** A product variant and quantity included as part of an Order. */
+model OrderLine {
+  productVariantId: string;
+  quantity: int32;
+}
+
+/** The delivery address recorded for an Order. */
+model OrderAddress {}
+
 enum OrderStatus {
-  Open: "open",
-  Canceled: "canceled",
-  Closed: "closed",
+  placed,
+  canceled,
+  closed,
 }

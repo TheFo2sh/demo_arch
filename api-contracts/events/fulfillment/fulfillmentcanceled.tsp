@@ -12,7 +12,7 @@ const event: EventContract = #{
   response: #{
     enabled: false,
     statusCode: 200,
-    body: "{\"fulfillment\":{\"orderReference\":\"ORD-1001\",\"lines\":[],\"status\":\"canceled\"},\"reason\":\"order_canceled\"}",
+    body: "{\"fulfillment\":{\"fulfillmentId\":\"567c525f-aeb8-4a58-bd99-f27c384c143a\",\"orderId\":\"4e8f9e39-86a5-445b-8af8-40d2fbc9c9ad\",\"fulfillmentLines\":[],\"status\":\"canceled\"}}",
   },
 };
 
@@ -26,35 +26,25 @@ model EventEnvelope {
 
 model EventData {
   fulfillment: Fulfillment;
-  reason: FulfillmentCancellationReason;
 }
 
 /** The preparation and delivery of items from a customer order. */
 model Fulfillment {
-  orderReference: string;
-  lines: FulfillmentLine[];
+  @format("uuid") fulfillmentId: string;
+  orderId: string;
+  fulfillmentLines: FulfillmentLine[];
   status: FulfillmentStatus;
-  carrier?: string;
-  trackingNumber?: string;
-  shippedAt?: utcDateTime;
-  deliveredAt?: utcDateTime;
-}
-
-enum FulfillmentCancellationReason {
-  OrderCanceled: "order_canceled",
-  UnableToFulfill: "unable_to_fulfill",
-  Other: "other",
 }
 
 /** A quantity from an order line included in a Fulfillment. */
 model FulfillmentLine {
-  orderLineReference: string;
+  orderLineId: string;
   quantity: int32;
 }
 
 enum FulfillmentStatus {
-  Preparing: "preparing",
-  Shipped: "shipped",
-  Delivered: "delivered",
-  Canceled: "canceled",
+  created,
+  shipped,
+  delivered,
+  canceled,
 }

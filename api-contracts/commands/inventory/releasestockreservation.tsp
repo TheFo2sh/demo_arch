@@ -12,17 +12,17 @@ const command: CommandContract = #{
   rest: #{
     enabled: false,
     method: "POST",
-    url: "/stock-reservations/{reference}/release",
+    url: "/stock-reservations/{stockReservationId}/release",
   },
   restDecidedBy: "user",
 };
 
 model input {
-  reference: string;
+  stockReservationId: string;
 }
 
 model computed {
-  status: ReservationStatus;
+  status: StockReservationStatus;
 }
 
 model output {
@@ -31,19 +31,19 @@ model output {
 
 model `context` {}
 
-enum ReservationStatus {
-  Active: "active",
-  Released: "released",
-  Expired: "expired",
-  Consumed: "consumed",
+enum StockReservationStatus {
+  reserved,
+  released,
+  consumed,
+  expired,
 }
 
 /** A reservation of a quantity of a product variant at a location that can be released, consumed, or expire. */
 model StockReservation {
-  variantReference: string;
-  locationReference: string;
-  reference: string;
+  @format("uuid") stockReservationId: string;
+  orderId: string;
+  productVariantId: string;
+  locationId: string;
   quantity: int32;
-  status: ReservationStatus;
-  expiresAt?: utcDateTime;
+  status: StockReservationStatus;
 }

@@ -12,7 +12,7 @@ const event: EventContract = #{
   response: #{
     enabled: true,
     statusCode: 200,
-    body: "{\"charge\":{\"paymentId\":\"PAY-1001\",\"providerReference\":\"CHG-1001\",\"amount\":10000,\"currency\":\"USD\",\"capturedAmount\":0,\"refundedAmount\":0,\"status\":\"voided\"}}",
+    body: "{\"charge\":{\"chargeId\":\"906b684b-0e28-4654-a706-9444b0b534ee\",\"paymentId\":\"5bcb70f4-8785-4be8-b38a-f1de18bdb8b4\"}}",
   },
 };
 
@@ -28,22 +28,8 @@ model EventData {
   charge: Charge;
 }
 
-/** The provider's own record of an authorization on a payment method, including what it authorizes, captures, refunds, and voids. */
+/** The provider's record of an authorization on a payment method, including authorization, capture, refund, and void activity. */
 model Charge {
+  @format("uuid") chargeId: string;
   paymentId: string;
-  providerReference: string;
-  amount: int64;
-  currency: string;
-  capturedAmount: int64;
-  refundedAmount: int64;
-  status: ChargeStatus;
-}
-
-enum ChargeStatus {
-  Authorized: "authorized",
-  Declined: "declined",
-  Captured: "captured",
-  PartiallyRefunded: "partially_refunded",
-  Refunded: "refunded",
-  Voided: "voided",
 }

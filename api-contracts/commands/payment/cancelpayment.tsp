@@ -12,84 +12,50 @@ const command: CommandContract = #{
   rest: #{
     enabled: true,
     method: "POST",
-    url: "/payments/{orderReference}/cancel",
+    url: "/payments/{paymentId}/cancel",
   },
-  restDecidedBy: "user",
+  restDecidedBy: "ai",
 };
 
 model input {
-  orderReference: string;
-  reason?: PaymentCancellationReason;
+  paymentId: string;
 }
 
 model computed {
   status: PaymentStatus;
-  providerReference: string;
 }
 
 model output {
-  orderReference: string;
   payment: Payment;
-  providerReference: string;
+  charge: Charge;
 }
 
 model `context` {}
 
-enum PaymentCancellationReason {
-  RequestedByPayer: "requested_by_payer",
-  Duplicate: "duplicate",
-  Fraud: "fraud",
-}
-
 enum PaymentStatus {
-  Pending: "pending",
-  Authorized: "authorized",
-  Captured: "captured",
-  PartiallyRefunded: "partially_refunded",
-  Refunded: "refunded",
-  Failed: "failed",
-  Canceled: "canceled",
+  created,
+  authorized,
+  failed,
+  captured,
+  canceled,
 }
 
 /** A customer payment that may be authorized, captured, canceled, or refunded. */
 model Payment {
-  amount: int64;
-  currency: string;
+  @format("uuid") paymentId: string;
+  orderId: string;
+  paymentMethod: PaymentMethod;
   status: PaymentStatus;
-  orderReference?: string;
-  paymentMethod?: PaymentMethod;
-  attempts: PaymentAttempt[];
-  capturedAmount: int64;
-  cancellationReason?: PaymentCancellationReason;
+}
+
+/** The provider's record of an authorization on a payment method, including authorization, capture, refund, and void activity. */
+model Charge {
+  @format("uuid") chargeId: string;
+  paymentId: string;
 }
 
 /** The type and optional display name of the method used for a Payment. */
 model PaymentMethod {
-  type: PaymentMethodType;
+  type: string;
   displayName?: string;
-}
-
-/** A recorded attempt to process a Payment. */
-model PaymentAttempt {
-  paymentId: string;
-  amount: int64;
-  currency: string;
-  paymentMethod?: PaymentMethodType;
-  status: PaymentAttemptStatus;
-  attemptedAt: utcDateTime;
-}
-
-enum PaymentMethodType {
-  Card: "card",
-  BankAccount: "bank_account",
-  Wallet: "wallet",
-  Cash: "cash",
-  BuyNowPayLater: "buy_now_pay_later",
-  Other: "other",
-}
-
-enum PaymentAttemptStatus {
-  Succeeded: "succeeded",
-  Pending: "pending",
-  Failed: "failed",
 }

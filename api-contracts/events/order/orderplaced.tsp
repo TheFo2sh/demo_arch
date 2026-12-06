@@ -12,7 +12,7 @@ const event: EventContract = #{
   response: #{
     enabled: false,
     statusCode: 200,
-    body: "{\"order\":{\"orderNumber\":\"ORD-1001\",\"lines\":[],\"shippingAddress\":{\"recipient\":\"Ava Smith\",\"addressLine1\":\"1 Main Street\",\"city\":\"London\",\"country\":\"GB\"},\"totalAmount\":10000,\"currency\":\"USD\",\"status\":\"open\",\"placedAt\":\"2025-01-15T10:00:00Z\"}}",
+    body: "{\"order\":{\"orderId\":\"4e8f9e39-86a5-445b-8af8-40d2fbc9c9ad\",\"customerId\":\"b2ef44b2-42cf-426a-9069-0f4dc0b2145c\",\"orderLines\":[],\"deliveryAddress\":{},\"status\":\"placed\"}}",
   },
 };
 
@@ -28,41 +28,26 @@ model EventData {
   order: Order;
 }
 
-/** A customer commitment to purchase goods, which a customer can cancel and view by status. */
+/** A customer commitment to purchase goods, which the customer can cancel and view by status. */
 model Order {
-  orderNumber: string;
-  customerReference?: string;
-  lines: OrderLine[];
-  shippingAddress: OrderAddress;
-  totalAmount: int64;
-  currency: string;
+  @format("uuid") orderId: string;
+  customerId: string;
+  orderLines: OrderLine[];
+  deliveryAddress: OrderAddress;
   status: OrderStatus;
-  placedAt: utcDateTime;
 }
 
 /** A product variant and quantity included as part of an Order. */
 model OrderLine {
-  productReference: string;
-  variantReference: string;
-  productTitle: string;
-  sku?: string;
+  productVariantId: string;
   quantity: int32;
-  unitPrice: int64;
 }
 
 /** The delivery address recorded for an Order. */
-model OrderAddress {
-  recipient: string;
-  addressLine1: string;
-  addressLine2?: string;
-  city: string;
-  region?: string;
-  postalCode?: string;
-  country: string;
-}
+model OrderAddress {}
 
 enum OrderStatus {
-  Open: "open",
-  Canceled: "canceled",
-  Closed: "closed",
+  placed,
+  canceled,
+  closed,
 }

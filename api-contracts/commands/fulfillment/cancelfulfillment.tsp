@@ -12,14 +12,13 @@ const command: CommandContract = #{
   rest: #{
     enabled: false,
     method: "POST",
-    url: "/fulfillments/{orderReference}/cancel",
+    url: "/fulfillments/{fulfillmentId}/cancel",
   },
   restDecidedBy: "user",
 };
 
 model input {
-  orderReference: string;
-  reason: FulfillmentCancellationReason;
+  fulfillmentId: string;
 }
 
 model computed {
@@ -32,32 +31,23 @@ model output {
 
 model `context` {}
 
-enum FulfillmentCancellationReason {
-  OrderCanceled: "order_canceled",
-  UnableToFulfill: "unable_to_fulfill",
-  Other: "other",
-}
-
 enum FulfillmentStatus {
-  Preparing: "preparing",
-  Shipped: "shipped",
-  Delivered: "delivered",
-  Canceled: "canceled",
+  created,
+  shipped,
+  delivered,
+  canceled,
 }
 
 /** The preparation and delivery of items from a customer order. */
 model Fulfillment {
-  orderReference: string;
-  lines: FulfillmentLine[];
+  @format("uuid") fulfillmentId: string;
+  orderId: string;
+  fulfillmentLines: FulfillmentLine[];
   status: FulfillmentStatus;
-  carrier?: string;
-  trackingNumber?: string;
-  shippedAt?: utcDateTime;
-  deliveredAt?: utcDateTime;
 }
 
 /** A quantity from an order line included in a Fulfillment. */
 model FulfillmentLine {
-  orderLineReference: string;
+  orderLineId: string;
   quantity: int32;
 }

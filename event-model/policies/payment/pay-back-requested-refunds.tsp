@@ -14,7 +14,7 @@ const policy: PolicyRules = #{
       event: "aed10c8f-f3e2-47b3-bf06-8b19b683fb83",
       rules: #[
         #{
-          id: "6069ce6c-6c8e-4778-af5d-92a5ad2ea732",
+          id: "96aeaeec-3687-4922-bded-595819668a67",
           command: "9a8468d1-9b9b-48dd-a4fe-c6d396666a36",
           commandName: "RefundCharge",
           description: "When a refund is requested, ask the payment provider to refund the charge.",

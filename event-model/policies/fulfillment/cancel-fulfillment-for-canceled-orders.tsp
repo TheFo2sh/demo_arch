@@ -14,7 +14,7 @@ const policy: PolicyRules = #{
       event: "b878a293-09ad-4892-a819-8e629edfb07c",
       rules: #[
         #{
-          id: "0cb14925-c34b-4bfb-8f7a-73935341cedb",
+          id: "43d384cb-b35b-4ab1-a6d3-0a8eae4f6723",
           command: "653488cb-417e-4efc-b2f4-4cb6f3fbb769",
           commandName: "CancelFulfillment",
           description: "When an order is canceled, cancel its fulfillment.",

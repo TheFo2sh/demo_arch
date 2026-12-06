@@ -12,7 +12,7 @@ const event: EventContract = #{
   response: #{
     enabled: true,
     statusCode: 200,
-    body: "{\"orderReference\":\"ORD-1001\",\"payment\":{\"amount\":10000,\"currency\":\"USD\",\"status\":\"canceled\",\"orderReference\":\"ORD-1001\",\"attempts\":[],\"capturedAmount\":0},\"providerReference\":\"CHG-1001\"}",
+    body: "{\"payment\":{\"paymentId\":\"5bcb70f4-8785-4be8-b38a-f1de18bdb8b4\",\"orderId\":\"4e8f9e39-86a5-445b-8af8-40d2fbc9c9ad\",\"paymentMethod\":{\"type\":\"card\"},\"status\":\"canceled\"},\"charge\":{\"chargeId\":\"906b684b-0e28-4654-a706-9444b0b534ee\",\"paymentId\":\"5bcb70f4-8785-4be8-b38a-f1de18bdb8b4\"}}",
   },
 };
 
@@ -25,67 +25,34 @@ model EventEnvelope {
 }
 
 model EventData {
-  orderReference: string;
   payment: Payment;
-  providerReference: string;
-  reason?: PaymentCancellationReason;
+  charge: Charge;
 }
 
 /** A customer payment that may be authorized, captured, canceled, or refunded. */
 model Payment {
-  amount: int64;
-  currency: string;
+  @format("uuid") paymentId: string;
+  orderId: string;
+  paymentMethod: PaymentMethod;
   status: PaymentStatus;
-  orderReference?: string;
-  paymentMethod?: PaymentMethod;
-  attempts: PaymentAttempt[];
-  capturedAmount: int64;
-  cancellationReason?: PaymentCancellationReason;
 }
 
-enum PaymentCancellationReason {
-  RequestedByPayer: "requested_by_payer",
-  Duplicate: "duplicate",
-  Fraud: "fraud",
-}
-
-enum PaymentStatus {
-  Pending: "pending",
-  Authorized: "authorized",
-  Captured: "captured",
-  PartiallyRefunded: "partially_refunded",
-  Refunded: "refunded",
-  Failed: "failed",
-  Canceled: "canceled",
+/** The provider's record of an authorization on a payment method, including authorization, capture, refund, and void activity. */
+model Charge {
+  @format("uuid") chargeId: string;
+  paymentId: string;
 }
 
 /** The type and optional display name of the method used for a Payment. */
 model PaymentMethod {
-  type: PaymentMethodType;
+  type: string;
   displayName?: string;
 }
 
-/** A recorded attempt to process a Payment. */
-model PaymentAttempt {
-  paymentId: string;
-  amount: int64;
-  currency: string;
-  paymentMethod?: PaymentMethodType;
-  status: PaymentAttemptStatus;
-  attemptedAt: utcDateTime;
-}
-
-enum PaymentMethodType {
-  Card: "card",
-  BankAccount: "bank_account",
-  Wallet: "wallet",
-  Cash: "cash",
-  BuyNowPayLater: "buy_now_pay_later",
-  Other: "other",
-}
-
-enum PaymentAttemptStatus {
-  Succeeded: "succeeded",
-  Pending: "pending",
-  Failed: "failed",
+enum PaymentStatus {
+  created,
+  authorized,
+  failed,
+  captured,
+  canceled,
 }

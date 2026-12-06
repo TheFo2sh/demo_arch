@@ -12,46 +12,44 @@ const command: CommandContract = #{
   rest: #{
     enabled: true,
     method: "POST",
-    url: "/payments/{orderReference}/refund",
+    url: "/payments/{paymentId}/refund",
   },
-  restDecidedBy: "user",
+  restDecidedBy: "ai",
 };
 
 model input {
-  orderReference: string;
-  amount?: int64;
-  reason?: RefundReason;
+  paymentId: string;
 }
 
 model computed {
+  refundId: string;
   status: RefundStatus;
-  providerReference: string;
 }
 
 model output {
   refund: Refund;
-  providerReference: string;
+  charge: Charge;
 }
 
 model `context` {}
 
-enum RefundReason {
-  Duplicate: "duplicate",
-  Fraud: "fraud",
-  RequestedByPayer: "requested_by_payer",
-}
-
 enum RefundStatus {
-  Pending: "pending",
-  Succeeded: "succeeded",
-  Failed: "failed",
+  requested,
+  succeeded,
+  failed,
 }
 
 /** A requested or recorded repayment of money for a Payment. */
 model Refund {
+  @format("uuid") refundId: string;
   paymentId: string;
-  amount: int64;
+  amount: decimal;
   currency: string;
   status: RefundStatus;
-  reason?: RefundReason;
+}
+
+/** The provider's record of an authorization on a payment method, including authorization, capture, refund, and void activity. */
+model Charge {
+  @format("uuid") chargeId: string;
+  paymentId: string;
 }

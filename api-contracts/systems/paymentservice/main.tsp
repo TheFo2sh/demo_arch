@@ -1,0 +1,120 @@
+// m1spec-artifact: systemContract ab4e4d67-c85b-41c4-946d-78cc67e38883
+// The API contract of the system "PaymentService", as M1Spec publishes it. Written by M1Spec: not read back.
+
+import "@typespec/http";
+using TypeSpec.Http;
+
+enum PaymentStatus {
+  created,
+  authorized,
+  failed,
+  captured,
+  canceled,
+}
+
+/** A customer payment that may be authorized, captured, canceled, or refunded. */
+model Payment {
+  @format("uuid") paymentId: string;
+  orderId: string;
+  paymentMethod: PaymentMethod;
+  status: PaymentStatus;
+}
+
+/** The provider's record of an authorization on a payment method, including authorization, capture, refund, and void activity. */
+model Charge {
+  @format("uuid") chargeId: string;
+  paymentId: string;
+}
+
+/** The type and optional display name of the method used for a Payment. */
+model PaymentMethod {
+  type: string;
+  displayName?: string;
+}
+
+enum RefundStatus {
+  requested,
+  succeeded,
+  failed,
+}
+
+/** A requested or recorded repayment of money for a Payment. */
+model Refund {
+  @format("uuid") refundId: string;
+  paymentId: string;
+  amount: decimal;
+  currency: string;
+  status: RefundStatus;
+}
+
+enum RefundResult {
+  succeeded,
+  failed,
+}
+
+model CancelPaymentInput {}
+
+model CancelPaymentOutput {
+  payment: Payment;
+  charge: Charge;
+}
+
+/** PaymentCanceled */
+model CancelPayment200Response {
+  @statusCode statusCode: 200;
+  @body body: CancelPaymentOutput;
+}
+
+@tag("PaymentService")
+@tag("domainStoryId:a6a09cc4-9b27-4bad-80d2-13ab5a2e55cd")
+@tag("domainLanguageId:8bb762d2-fa06-40c4-aea2-adc926b8f81e")
+@tag("type:command")
+@tag("source:CancelPayment")
+@route("/payments/{paymentId}/cancel")
+@post
+op CancelPayment(@path paymentId: string, @body body: CancelPaymentInput): CancelPayment200Response;
+
+model RefundPaymentInput {}
+
+model RefundPaymentOutput {
+  refund: Refund;
+  charge: Charge;
+}
+
+/** RefundRequested */
+model RefundPayment200Response {
+  @statusCode statusCode: 200;
+  @body body: RefundPaymentOutput;
+}
+
+@tag("PaymentService")
+@tag("domainStoryId:a6a09cc4-9b27-4bad-80d2-13ab5a2e55cd")
+@tag("domainLanguageId:8bb762d2-fa06-40c4-aea2-adc926b8f81e")
+@tag("type:command")
+@tag("source:RefundPayment")
+@route("/payments/{paymentId}/refund")
+@post
+op RefundPayment(@path paymentId: string, @body body: RefundPaymentInput): RefundPayment200Response;
+
+model RecordRefundInput {
+  result: RefundResult;
+}
+
+model RecordRefundOutput {
+  refund: Refund;
+}
+
+/** RefundSucceeded, RefundFailed */
+model RecordRefund200Response {
+  @statusCode statusCode: 200;
+  @body body: RecordRefundOutput;
+}
+
+@tag("PaymentService")
+@tag("domainStoryId:a6a09cc4-9b27-4bad-80d2-13ab5a2e55cd")
+@tag("domainLanguageId:8bb762d2-fa06-40c4-aea2-adc926b8f81e")
+@tag("type:command")
+@tag("source:RecordRefund")
+@route("/refunds/{refundId}/record-result")
+@post
+op RecordRefund(@path refundId: string, @body body: RecordRefundInput): RecordRefund200Response;

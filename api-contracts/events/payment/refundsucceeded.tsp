@@ -12,7 +12,7 @@ const event: EventContract = #{
   response: #{
     enabled: true,
     statusCode: 200,
-    body: "{\"refund\":{\"paymentId\":\"PAY-1001\",\"amount\":10000,\"currency\":\"USD\",\"status\":\"succeeded\"}}",
+    body: "{\"refund\":{\"refundId\":\"edb9b0b8-8d83-42af-8ba7-4fe768b62be2\",\"paymentId\":\"5bcb70f4-8785-4be8-b38a-f1de18bdb8b4\",\"amount\":100.00,\"currency\":\"USD\",\"status\":\"succeeded\"}}",
   },
 };
 
@@ -30,21 +30,15 @@ model EventData {
 
 /** A requested or recorded repayment of money for a Payment. */
 model Refund {
+  @format("uuid") refundId: string;
   paymentId: string;
-  amount: int64;
+  amount: decimal;
   currency: string;
   status: RefundStatus;
-  reason?: RefundReason;
 }
 
 enum RefundStatus {
-  Pending: "pending",
-  Succeeded: "succeeded",
-  Failed: "failed",
-}
-
-enum RefundReason {
-  Duplicate: "duplicate",
-  Fraud: "fraud",
-  RequestedByPayer: "requested_by_payer",
+  requested,
+  succeeded,
+  failed,
 }

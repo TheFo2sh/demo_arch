@@ -64,4 +64,62 @@ const system: SystemColumns = #{
       ],
     },
   ],
+  endpoints: #[
+    #{
+      language: "8bb762d2-fa06-40c4-aea2-adc926b8f81e",
+      command: "80a18fd4-96c5-478f-a61c-fd64ea24fb32",
+      name: "CancelPayment",
+      story: "a6a09cc4-9b27-4bad-80d2-13ab5a2e55cd",
+      method: "POST",
+      url: "/payments/{paymentId}/cancel",
+      payload: "model input {\n  paymentId: string;\n}\n\nmodel computed {\n  status: PaymentStatus;\n}\n\nmodel output {\n  payment: Payment;\n  charge: Charge;\n}\n\nmodel `context` {}\n\nenum PaymentStatus {\n  created,\n  authorized,\n  failed,\n  captured,\n  canceled,\n}\n\n/** A customer payment that may be authorized, captured, canceled, or refunded. */\nmodel Payment {\n  @format(\"uuid\") paymentId: string;\n  orderId: string;\n  paymentMethod: PaymentMethod;\n  status: PaymentStatus;\n}\n\n/** The provider's record of an authorization on a payment method, including authorization, capture, refund, and void activity. */\nmodel Charge {\n  @format(\"uuid\") chargeId: string;\n  paymentId: string;\n}\n\n/** The type and optional display name of the method used for a Payment. */\nmodel PaymentMethod {\n  type: string;\n  displayName?: string;\n}",
+      responses: #[
+        #{
+          event: "PaymentCanceled",
+          statusCode: 200,
+          body: "{\"payment\":{\"paymentId\":\"5bcb70f4-8785-4be8-b38a-f1de18bdb8b4\",\"orderId\":\"4e8f9e39-86a5-445b-8af8-40d2fbc9c9ad\",\"paymentMethod\":{\"type\":\"card\"},\"status\":\"canceled\"},\"charge\":{\"chargeId\":\"906b684b-0e28-4654-a706-9444b0b534ee\",\"paymentId\":\"5bcb70f4-8785-4be8-b38a-f1de18bdb8b4\"}}",
+        },
+      ],
+      publishedAt: "2026-12-06T11:34:49.944Z",
+    },
+    #{
+      language: "8bb762d2-fa06-40c4-aea2-adc926b8f81e",
+      command: "14acfab0-aa76-431f-a754-c276b43cd742",
+      name: "RefundPayment",
+      story: "a6a09cc4-9b27-4bad-80d2-13ab5a2e55cd",
+      method: "POST",
+      url: "/payments/{paymentId}/refund",
+      payload: "model input {\n  paymentId: string;\n}\n\nmodel computed {\n  refundId: string;\n  status: RefundStatus;\n}\n\nmodel output {\n  refund: Refund;\n  charge: Charge;\n}\n\nmodel `context` {}\n\nenum RefundStatus {\n  requested,\n  succeeded,\n  failed,\n}\n\n/** A requested or recorded repayment of money for a Payment. */\nmodel Refund {\n  @format(\"uuid\") refundId: string;\n  paymentId: string;\n  amount: decimal;\n  currency: string;\n  status: RefundStatus;\n}\n\n/** The provider's record of an authorization on a payment method, including authorization, capture, refund, and void activity. */\nmodel Charge {\n  @format(\"uuid\") chargeId: string;\n  paymentId: string;\n}",
+      responses: #[
+        #{
+          event: "RefundRequested",
+          statusCode: 200,
+          body: "{\"refund\":{\"refundId\":\"edb9b0b8-8d83-42af-8ba7-4fe768b62be2\",\"paymentId\":\"5bcb70f4-8785-4be8-b38a-f1de18bdb8b4\",\"amount\":100.00,\"currency\":\"USD\",\"status\":\"requested\"},\"charge\":{\"chargeId\":\"906b684b-0e28-4654-a706-9444b0b534ee\",\"paymentId\":\"5bcb70f4-8785-4be8-b38a-f1de18bdb8b4\"}}",
+        },
+      ],
+      publishedAt: "2026-12-06T11:34:49.954Z",
+    },
+    #{
+      language: "8bb762d2-fa06-40c4-aea2-adc926b8f81e",
+      command: "81859837-4af9-4862-b1f7-3aabdd55d31a",
+      name: "RecordRefund",
+      story: "a6a09cc4-9b27-4bad-80d2-13ab5a2e55cd",
+      method: "POST",
+      url: "/refunds/{refundId}/record-result",
+      payload: "model input {\n  refundId: string;\n  result: RefundResult;\n}\n\nmodel computed {\n  status: RefundStatus;\n}\n\nmodel output {\n  refund: Refund;\n}\n\nmodel `context` {}\n\nenum RefundResult {\n  succeeded,\n  failed,\n}\n\nenum RefundStatus {\n  requested,\n  succeeded,\n  failed,\n}\n\n/** A requested or recorded repayment of money for a Payment. */\nmodel Refund {\n  @format(\"uuid\") refundId: string;\n  paymentId: string;\n  amount: decimal;\n  currency: string;\n  status: RefundStatus;\n}",
+      responses: #[
+        #{
+          event: "RefundSucceeded",
+          statusCode: 200,
+          body: "{\"refund\":{\"refundId\":\"edb9b0b8-8d83-42af-8ba7-4fe768b62be2\",\"paymentId\":\"5bcb70f4-8785-4be8-b38a-f1de18bdb8b4\",\"amount\":100.00,\"currency\":\"USD\",\"status\":\"succeeded\"}}",
+        },
+        #{
+          event: "RefundFailed",
+          statusCode: 200,
+          body: "{\"refund\":{\"refundId\":\"edb9b0b8-8d83-42af-8ba7-4fe768b62be2\",\"paymentId\":\"5bcb70f4-8785-4be8-b38a-f1de18bdb8b4\",\"amount\":100.00,\"currency\":\"USD\",\"status\":\"failed\"}}",
+        },
+      ],
+      publishedAt: "2026-12-06T11:34:49.966Z",
+    },
+  ],
 };
