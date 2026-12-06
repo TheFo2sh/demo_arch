@@ -12,7 +12,7 @@ const command: CommandContract = #{
   rest: #{
     enabled: true,
     method: "GET",
-    url: "/payments/{paymentId}",
+    url: "/payments/{paymentId}/status",
   },
   restDecidedBy: "user",
 };
@@ -24,21 +24,11 @@ model input {
 model computed {}
 
 model output {
-  payment: Payment;
+  paymentId: string;
+  status: PaymentStatus;
 }
 
 model `context` {}
-
-model Payment {
-  amount: int64;
-  currency: string;
-  status: PaymentStatus;
-  orderReference?: string;
-  paymentMethod?: PaymentMethod;
-  attempts: PaymentAttempt[];
-  capturedAmount: int64;
-  cancellationReason?: PaymentCancellationReason;
-}
 
 enum PaymentStatus {
   Pending: "pending",
@@ -48,39 +38,4 @@ enum PaymentStatus {
   Refunded: "refunded",
   Failed: "failed",
   Canceled: "canceled",
-}
-
-model PaymentMethod {
-  type: PaymentMethodType;
-  displayName?: string;
-}
-
-model PaymentAttempt {
-  paymentId: string;
-  amount: int64;
-  currency: string;
-  paymentMethod?: PaymentMethodType;
-  status: PaymentAttemptStatus;
-  attemptedAt: utcDateTime;
-}
-
-enum PaymentCancellationReason {
-  RequestedByPayer: "requested_by_payer",
-  Duplicate: "duplicate",
-  Fraud: "fraud",
-}
-
-enum PaymentMethodType {
-  Card: "card",
-  BankAccount: "bank_account",
-  Wallet: "wallet",
-  Cash: "cash",
-  BuyNowPayLater: "buy_now_pay_later",
-  Other: "other",
-}
-
-enum PaymentAttemptStatus {
-  Succeeded: "succeeded",
-  Pending: "pending",
-  Failed: "failed",
 }

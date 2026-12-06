@@ -96,6 +96,20 @@ model RefundPayment200Response {
 @post
 op RefundPayment(@path paymentId: string, @body body: RefundPaymentInput): RefundPayment200Response;
 
+model ViewPaymentStatusOutput {
+  paymentId: string;
+  status: PaymentStatus;
+}
+
+@tag("PaymentService")
+@tag("domainStoryId:12ec660b-5d7e-4b89-b69c-5db2febcd7ba")
+@tag("domainLanguageId:bf73c9aa-e4ed-4e99-a903-e44f48e822a5")
+@tag("type:command")
+@tag("source:ViewPaymentStatus")
+@route("/payments/{paymentId}/status")
+@get
+op ViewPaymentStatus(@path paymentId: string): ViewPaymentStatusOutput;
+
 model RecordRefundInput {
   result: RefundResult;
 }
