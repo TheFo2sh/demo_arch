@@ -104,6 +104,16 @@ const domainLanguage: DomainLanguage = #{
       name: "Release reservations for canceled orders",
       icon: "/iconify/mdi/gavel.svg",
     },
+    #{
+      id: "06a1e287-63dd-4d37-a00d-b619da168af3",
+      name: "Reserve stock for cart items",
+      icon: "/iconify/mdi/gavel.svg",
+    },
+    #{
+      id: "d92941f2-e633-4506-be60-0a4423106b74",
+      name: "Release stock for abandoned carts",
+      icon: "/iconify/mdi/gavel.svg",
+    },
   ],
   triggers: #[],
   datastores: #[],

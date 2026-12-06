@@ -4,6 +4,7 @@ This repository describes the demo domain through its domain languages and archi
 
 ## Domain languages
 
+- **Catalog** covers managing products, variants, and the product information offered for sale, with 5 commands and 4 events.
 - **Default test Language** covers products, orders, invoices, payments and inventory, with 0 commands and 7 events.
 - **Fulfillment** covers preparing, shipping, and delivering items from customer orders, with 5 commands and 4 events.
 - **Inventory** covers tracking stock by product variant and location, including reservations, with 6 commands and 5 events.
@@ -14,6 +15,7 @@ This repository describes the demo domain through its domain languages and archi
 ## Domain stories
 
 - **Cancel an order** in the Order domain language.
+- **Shop and fill a cart** in the ShoppingCart domain language.
 
 ## Systems and their APIs
 
@@ -30,6 +32,7 @@ This repository describes the demo domain through its domain languages and archi
 - **PaymentProvider** — [main.tsp](api-contracts/systems/paymentprovider/main.tsp)
   - `POST /charges/{chargeId}/void` — "VoidAuthorization"
   - `POST /charges/{chargeId}/refund` — "RefundCharge"
+- **CatalogService**
 
 ## Architecture (C4)
 
