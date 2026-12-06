@@ -1,11 +1,11 @@
-// m1spec-artifact: domainLanguage 80cd6a51-7095-4fcf-81f6-c7ec05e2e5eb
+// m1spec-artifact: domainLanguage e104e90b-3197-4bd4-8606-d1b971fe2bc8
 import "../../m1spec/main.tsp";
 
 using M1Spec;
 
 /** The domain language "Inventory". */
 const domainLanguage: DomainLanguage = #{
-  id: "80cd6a51-7095-4fcf-81f6-c7ec05e2e5eb",
+  id: "e104e90b-3197-4bd4-8606-d1b971fe2bc8",
   name: "Inventory",
   description: "Tracking stock by product variant and location, including reservations.",
   icon: "/iconify/mdi/warehouse.svg",

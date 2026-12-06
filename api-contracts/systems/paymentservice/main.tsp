@@ -66,8 +66,8 @@ model CancelPayment200Response {
 }
 
 @tag("PaymentService")
-@tag("domainStoryId:a6a09cc4-9b27-4bad-80d2-13ab5a2e55cd")
-@tag("domainLanguageId:8bb762d2-fa06-40c4-aea2-adc926b8f81e")
+@tag("domainStoryId:12ec660b-5d7e-4b89-b69c-5db2febcd7ba")
+@tag("domainLanguageId:bf73c9aa-e4ed-4e99-a903-e44f48e822a5")
 @tag("type:command")
 @tag("source:CancelPayment")
 @route("/payments/{paymentId}/cancel")
@@ -88,8 +88,8 @@ model RefundPayment200Response {
 }
 
 @tag("PaymentService")
-@tag("domainStoryId:a6a09cc4-9b27-4bad-80d2-13ab5a2e55cd")
-@tag("domainLanguageId:8bb762d2-fa06-40c4-aea2-adc926b8f81e")
+@tag("domainStoryId:12ec660b-5d7e-4b89-b69c-5db2febcd7ba")
+@tag("domainLanguageId:bf73c9aa-e4ed-4e99-a903-e44f48e822a5")
 @tag("type:command")
 @tag("source:RefundPayment")
 @route("/payments/{paymentId}/refund")
@@ -111,8 +111,8 @@ model RecordRefund200Response {
 }
 
 @tag("PaymentService")
-@tag("domainStoryId:a6a09cc4-9b27-4bad-80d2-13ab5a2e55cd")
-@tag("domainLanguageId:8bb762d2-fa06-40c4-aea2-adc926b8f81e")
+@tag("domainStoryId:12ec660b-5d7e-4b89-b69c-5db2febcd7ba")
+@tag("domainLanguageId:bf73c9aa-e4ed-4e99-a903-e44f48e822a5")
 @tag("type:command")
 @tag("source:RecordRefund")
 @route("/refunds/{refundId}/record-result")

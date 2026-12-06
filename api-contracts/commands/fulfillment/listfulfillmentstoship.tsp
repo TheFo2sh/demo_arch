@@ -1,4 +1,4 @@
-// m1spec-artifact: command c19bc950-68af-47ec-9792-5b9ebcf04946/8665cca6-bead-4fee-b98e-4bdb95101c3a
+// m1spec-artifact: command 720135b0-8a9e-4faf-b821-3c8d78db6777/8665cca6-bead-4fee-b98e-4bdb95101c3a
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const command: CommandContract = #{
   id: "8665cca6-bead-4fee-b98e-4bdb95101c3a",
   name: "ListFulfillmentsToShip",
-  language: "c19bc950-68af-47ec-9792-5b9ebcf04946",
+  language: "720135b0-8a9e-4faf-b821-3c8d78db6777",
   languageName: "Fulfillment",
   rest: #{
     enabled: true,
