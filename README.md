@@ -9,6 +9,7 @@ This repository describes the demo domain through its domain languages and archi
 - **Inventory** covers tracking stock by product variant and location, including reservations, with 6 commands and 5 events.
 - **Order** covers recording and managing customer commitments to purchase goods, with 4 commands and 3 events.
 - **Payment** covers authorizing, capturing, and refunding customer payments, with 12 commands and 14 events.
+- **ShoppingCart** covers managing a shopper's selected items before checkout, with 7 commands and 5 events.
 
 ## Domain stories
 
