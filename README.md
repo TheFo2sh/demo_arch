@@ -24,6 +24,7 @@ This repository describes the demo domain through its domain languages and archi
 - **PaymentService** — [main.tsp](api-contracts/systems/paymentservice/main.tsp)
   - `POST /payments/{paymentId}/cancel` — "CancelPayment"
   - `POST /payments/{paymentId}/refund` — "RefundPayment"
+  - `GET /payments/{paymentId}/status` — "ViewPaymentStatus"
   - `POST /refunds/{refundId}/record-result` — "RecordRefund"
 - **PaymentProvider** — [main.tsp](api-contracts/systems/paymentprovider/main.tsp)
   - `POST /charges/{chargeId}/void` — "VoidAuthorization"
