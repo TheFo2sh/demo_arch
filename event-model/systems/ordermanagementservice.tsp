@@ -9,16 +9,16 @@ const system: SystemColumns = #{
   name: "OrderManagementService",
   stories: #[
     #{
-      story: "12ec660b-5d7e-4b89-b69c-5db2febcd7ba",
+      story: "dfe4d1ff-a920-4f9d-9e33-c933c2610819",
       storyName: "Cancel an order",
       commands: #[
         #{
-          language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+          language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
           id: "3f82318c-9140-4fea-ac41-21290be41c1f",
           name: "CancelOrder",
         },
         #{
-          language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+          language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
           id: "6720db30-8bc4-4766-9708-ef26f3fdb697",
           name: "ViewCustomerOrders",
         },
@@ -26,17 +26,17 @@ const system: SystemColumns = #{
       policies: #[],
       events: #[
         #{
-          language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+          language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
           id: "b878a293-09ad-4892-a819-8e629edfb07c",
           name: "OrderCanceled",
         },
         #{
-          language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+          language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
           id: "4cbc1bbf-b0fb-41bc-9723-a9af1da64618",
           name: "OrderPlaced",
         },
         #{
-          language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+          language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
           id: "86779b50-4b7a-4841-a2c7-d3397d2098c0",
           name: "OrderClosed",
         },
@@ -45,10 +45,10 @@ const system: SystemColumns = #{
   ],
   endpoints: #[
     #{
-      language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+      language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
       command: "3f82318c-9140-4fea-ac41-21290be41c1f",
       name: "CancelOrder",
-      story: "12ec660b-5d7e-4b89-b69c-5db2febcd7ba",
+      story: "dfe4d1ff-a920-4f9d-9e33-c933c2610819",
       method: "POST",
       url: "/orders/{orderId}/cancel",
       payload: "model input {\n  orderId: string;\n  reason: OrderCancellationReason;\n}\n\nmodel computed {\n  status: OrderStatus;\n}\n\nmodel output {\n  order: Order;\n  reason: OrderCancellationReason;\n  paymentId: string;\n  paymentStatus: PaymentCancellationState;\n  fulfillmentId: string;\n  stockReservationId: string;\n}\n\nmodel `context` {}\n\nenum OrderCancellationReason {\n  customerRequested,\n  other,\n}\n\nenum PaymentCancellationState {\n  pending,\n  authorized,\n  captured,\n  partiallyRefunded: \"partially_refunded\",\n}\n\nenum OrderStatus {\n  placed,\n  canceled,\n  closed,\n}\n\n/** A customer commitment to purchase goods, which the customer can cancel and view by status. */\nmodel Order {\n  @format(\"uuid\") orderId: string;\n  customerId: string;\n  orderLines: OrderLine[];\n  deliveryAddress: OrderAddress;\n  status: OrderStatus;\n}\n\n/** A product variant and quantity included as part of an Order. */\nmodel OrderLine {\n  productVariantId: string;\n  quantity: int32;\n}\n\n/** The delivery address recorded for an Order. */\nmodel OrderAddress {}",
@@ -62,10 +62,10 @@ const system: SystemColumns = #{
       publishedAt: "2026-12-06T11:34:49.937Z",
     },
     #{
-      language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+      language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
       command: "6720db30-8bc4-4766-9708-ef26f3fdb697",
       name: "ViewCustomerOrders",
-      story: "12ec660b-5d7e-4b89-b69c-5db2febcd7ba",
+      story: "dfe4d1ff-a920-4f9d-9e33-c933c2610819",
       method: "GET",
       url: "/orders",
       payload: "model input {\n  orderId: string;\n}\n\nmodel computed {}\n\nmodel output {\n  order: Order;\n}\n\nmodel `context` {}\n\n/** A customer commitment to purchase goods, which the customer can cancel and view by status. */\nmodel Order {\n  @format(\"uuid\") orderId: string;\n  customerId: string;\n  orderLines: OrderLine[];\n  deliveryAddress: OrderAddress;\n  status: OrderStatus;\n}\n\n/** A product variant and quantity included as part of an Order. */\nmodel OrderLine {\n  productVariantId: string;\n  quantity: int32;\n}\n\n/** The delivery address recorded for an Order. */\nmodel OrderAddress {}\n\nenum OrderStatus {\n  placed,\n  canceled,\n  closed,\n}",

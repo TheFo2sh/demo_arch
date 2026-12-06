@@ -1,4 +1,4 @@
-// m1spec-artifact: technology 16ce9ff1-e1eb-47fd-9a36-883aabb38cc3/b4491b50-81ee-4863-9e3b-0a82fb2cb02a
+// m1spec-artifact: technology 73e711c9-aee5-447a-8d4e-79e5be4fd01c/b4491b50-81ee-4863-9e3b-0a82fb2cb02a
 import "../../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -6,7 +6,7 @@ using M1Spec;
 /** The technology "Amazon Simple Storage Service" of the catalog "Default": its texts are the files beside this one. */
 const technology: Technology = #{
   id: "b4491b50-81ee-4863-9e3b-0a82fb2cb02a",
-  catalog: "16ce9ff1-e1eb-47fd-9a36-883aabb38cc3",
+  catalog: "73e711c9-aee5-447a-8d4e-79e5be4fd01c",
   catalogName: "Default",
   name: "Amazon Simple Storage Service",
   description: "description.md",

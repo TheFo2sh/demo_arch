@@ -1,4 +1,4 @@
-// m1spec-artifact: technology 16ce9ff1-e1eb-47fd-9a36-883aabb38cc3/ede7073d-032b-41e0-8314-2a3aff8d8e42
+// m1spec-artifact: technology 73e711c9-aee5-447a-8d4e-79e5be4fd01c/ede7073d-032b-41e0-8314-2a3aff8d8e42
 import "../../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -6,7 +6,7 @@ using M1Spec;
 /** The technology "Amazon Elastic Container Registry" of the catalog "Default": its texts are the files beside this one. */
 const technology: Technology = #{
   id: "ede7073d-032b-41e0-8314-2a3aff8d8e42",
-  catalog: "16ce9ff1-e1eb-47fd-9a36-883aabb38cc3",
+  catalog: "73e711c9-aee5-447a-8d4e-79e5be4fd01c",
   catalogName: "Default",
   name: "Amazon Elastic Container Registry",
   description: "description.md",

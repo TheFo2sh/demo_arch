@@ -9,45 +9,45 @@ const system: SystemColumns = #{
   name: "PaymentProvider",
   stories: #[
     #{
-      story: "12ec660b-5d7e-4b89-b69c-5db2febcd7ba",
+      story: "dfe4d1ff-a920-4f9d-9e33-c933c2610819",
       storyName: "Cancel an order",
       commands: #[
         #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           id: "87bb4d5e-855b-4889-bddf-899bfb83e87e",
           name: "VoidAuthorization",
         },
         #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           id: "9a8468d1-9b9b-48dd-a4fe-c6d396666a36",
           name: "RefundCharge",
         },
       ],
       policies: #[
         #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           id: "e4071a82-13d9-4cc5-ae1c-a7bc5545aa0f",
           name: "Void canceled authorizations",
         },
         #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           id: "cff374ed-595f-4249-82c6-71b4375df614",
           name: "Pay back requested refunds",
         },
       ],
       events: #[
         #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           id: "0fd9ffe9-83bc-41c7-b386-ff919ce9781f",
           name: "AuthorizationVoided",
         },
         #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           id: "c2a7ba82-9886-45cb-b944-32f2d2b5417d",
           name: "ChargeRefunded",
         },
         #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           id: "f5f255f5-16a1-4953-8b8f-52403fff4830",
           name: "RefundDeclined",
         },
@@ -56,10 +56,10 @@ const system: SystemColumns = #{
   ],
   endpoints: #[
     #{
-      language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+      language: "188e5774-97f1-48ee-b34e-2386843ad653",
       command: "87bb4d5e-855b-4889-bddf-899bfb83e87e",
       name: "VoidAuthorization",
-      story: "12ec660b-5d7e-4b89-b69c-5db2febcd7ba",
+      story: "dfe4d1ff-a920-4f9d-9e33-c933c2610819",
       method: "POST",
       url: "/charges/{chargeId}/void",
       payload: "model input {\n  chargeId: string;\n}\n\nmodel computed {}\n\nmodel output {\n  charge: Charge;\n}\n\nmodel `context` {}\n\n/** The provider's record of an authorization on a payment method, including authorization, capture, refund, and void activity. */\nmodel Charge {\n  @format(\"uuid\") chargeId: string;\n  paymentId: string;\n}",
@@ -73,10 +73,10 @@ const system: SystemColumns = #{
       publishedAt: "2026-12-06T11:34:49.949Z",
     },
     #{
-      language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+      language: "188e5774-97f1-48ee-b34e-2386843ad653",
       command: "9a8468d1-9b9b-48dd-a4fe-c6d396666a36",
       name: "RefundCharge",
-      story: "12ec660b-5d7e-4b89-b69c-5db2febcd7ba",
+      story: "dfe4d1ff-a920-4f9d-9e33-c933c2610819",
       method: "POST",
       url: "/charges/{chargeId}/refund",
       payload: "model input {\n  chargeId: string;\n  refundId: string;\n  amount: decimal;\n}\n\nmodel computed {}\n\nmodel output {\n  charge: Charge;\n  refundId: string;\n  amount: decimal;\n  reason?: string;\n}\n\nmodel `context` {}\n\n/** The provider's record of an authorization on a payment method, including authorization, capture, refund, and void activity. */\nmodel Charge {\n  @format(\"uuid\") chargeId: string;\n  paymentId: string;\n}",

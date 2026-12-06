@@ -9,25 +9,25 @@ const system: SystemColumns = #{
   name: "InventoryService",
   stories: #[
     #{
-      story: "12ec660b-5d7e-4b89-b69c-5db2febcd7ba",
+      story: "dfe4d1ff-a920-4f9d-9e33-c933c2610819",
       storyName: "Cancel an order",
       commands: #[
         #{
-          language: "e104e90b-3197-4bd4-8606-d1b971fe2bc8",
+          language: "ca80cc28-e3d5-4d38-8fed-a88de86b4ebb",
           id: "93d9093e-6b77-4427-8791-b8ca8ebb2526",
           name: "ReleaseStockReservation",
         },
       ],
       policies: #[
         #{
-          language: "e104e90b-3197-4bd4-8606-d1b971fe2bc8",
+          language: "ca80cc28-e3d5-4d38-8fed-a88de86b4ebb",
           id: "5a00a071-6c5b-4da2-bf78-b21c858ce56e",
           name: "Release reservations for canceled orders",
         },
       ],
       events: #[
         #{
-          language: "e104e90b-3197-4bd4-8606-d1b971fe2bc8",
+          language: "ca80cc28-e3d5-4d38-8fed-a88de86b4ebb",
           id: "d8a4bebb-ea68-433e-a5b7-5f9cde27c97c",
           name: "StockReservationReleased",
         },

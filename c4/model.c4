@@ -8,54 +8,54 @@ model {
     technology_78ed66cd-048c-4637-9f95-d5809da69d5c = platform 'Amazon Virtual Private Cloud' {
       metadata {
         id '4362c331-e97b-41ed-8692-4e21fb89c69c.technology-78ed66cd-048c-4637-9f95-d5809da69d5c'
-        ref '16ce9ff1-e1eb-47fd-9a36-883aabb38cc3/78ed66cd-048c-4637-9f95-d5809da69d5c'
+        ref '73e711c9-aee5-447a-8d4e-79e5be4fd01c/78ed66cd-048c-4637-9f95-d5809da69d5c'
       }
     }
     technology_bb232c63-a686-4bef-8181-67432b48c990 = platform 'Amazon Elastic Kubernetes Service' {
       metadata {
         id '4362c331-e97b-41ed-8692-4e21fb89c69c.technology-bb232c63-a686-4bef-8181-67432b48c990'
         resourceGroup 'cdcd83e5-d2fa-496a-bb9a-abe2043f4b6b'
-        ref '16ce9ff1-e1eb-47fd-9a36-883aabb38cc3/bb232c63-a686-4bef-8181-67432b48c990'
+        ref '73e711c9-aee5-447a-8d4e-79e5be4fd01c/bb232c63-a686-4bef-8181-67432b48c990'
       }
     }
     technology_ede7073d-032b-41e0-8314-2a3aff8d8e42 = platform 'Amazon Elastic Container Registry' {
       metadata {
         id '4362c331-e97b-41ed-8692-4e21fb89c69c.technology-ede7073d-032b-41e0-8314-2a3aff8d8e42'
         resourceGroup 'cdcd83e5-d2fa-496a-bb9a-abe2043f4b6b'
-        ref '16ce9ff1-e1eb-47fd-9a36-883aabb38cc3/ede7073d-032b-41e0-8314-2a3aff8d8e42'
+        ref '73e711c9-aee5-447a-8d4e-79e5be4fd01c/ede7073d-032b-41e0-8314-2a3aff8d8e42'
       }
     }
     technology_b4491b50-81ee-4863-9e3b-0a82fb2cb02a = platform 'Amazon Simple Storage Service' {
       metadata {
         id '4362c331-e97b-41ed-8692-4e21fb89c69c.technology-b4491b50-81ee-4863-9e3b-0a82fb2cb02a'
         resourceGroup 'cdcd83e5-d2fa-496a-bb9a-abe2043f4b6b'
-        ref '16ce9ff1-e1eb-47fd-9a36-883aabb38cc3/b4491b50-81ee-4863-9e3b-0a82fb2cb02a'
+        ref '73e711c9-aee5-447a-8d4e-79e5be4fd01c/b4491b50-81ee-4863-9e3b-0a82fb2cb02a'
       }
     }
     technology_08943ee9-c174-4ad5-8b78-aeec3f09a12f = platform 'AWS Identity and Access Management' {
       metadata {
         id '4362c331-e97b-41ed-8692-4e21fb89c69c.technology-08943ee9-c174-4ad5-8b78-aeec3f09a12f'
         resourceGroup 'cdcd83e5-d2fa-496a-bb9a-abe2043f4b6b'
-        ref '16ce9ff1-e1eb-47fd-9a36-883aabb38cc3/08943ee9-c174-4ad5-8b78-aeec3f09a12f'
+        ref '73e711c9-aee5-447a-8d4e-79e5be4fd01c/08943ee9-c174-4ad5-8b78-aeec3f09a12f'
       }
     }
     technology_21cb558e-33b6-4d53-8c4e-b258340a9fa8 = platform 'Amazon CloudWatch' {
       metadata {
         id '4362c331-e97b-41ed-8692-4e21fb89c69c.technology-21cb558e-33b6-4d53-8c4e-b258340a9fa8'
         resourceGroup 'cdcd83e5-d2fa-496a-bb9a-abe2043f4b6b'
-        ref '16ce9ff1-e1eb-47fd-9a36-883aabb38cc3/21cb558e-33b6-4d53-8c4e-b258340a9fa8'
+        ref '73e711c9-aee5-447a-8d4e-79e5be4fd01c/21cb558e-33b6-4d53-8c4e-b258340a9fa8'
       }
     }
     technology_1a67e842-3f2a-4790-8203-c7e72692bd31 = platform 'AWS Outposts' {
       metadata {
         id '4362c331-e97b-41ed-8692-4e21fb89c69c.technology-1a67e842-3f2a-4790-8203-c7e72692bd31'
         resourceGroup 'a9bc1024-7fa8-49d0-a655-5f8029d98f17'
-        ref '16ce9ff1-e1eb-47fd-9a36-883aabb38cc3/1a67e842-3f2a-4790-8203-c7e72692bd31'
+        ref '73e711c9-aee5-447a-8d4e-79e5be4fd01c/1a67e842-3f2a-4790-8203-c7e72692bd31'
       }
       technology_fc46412f-fe88-4f6f-ac4a-a10eb734bcea = platform 'Amazon EC2' {
         metadata {
           id '4362c331-e97b-41ed-8692-4e21fb89c69c.technology-fc46412f-fe88-4f6f-ac4a-a10eb734bcea'
-          ref '16ce9ff1-e1eb-47fd-9a36-883aabb38cc3/fc46412f-fe88-4f6f-ac4a-a10eb734bcea'
+          ref '73e711c9-aee5-447a-8d4e-79e5be4fd01c/fc46412f-fe88-4f6f-ac4a-a10eb734bcea'
         }
         system_b938331f-d389-4bcc-9eb0-db49d6c32942 = system 'OrderManagementService' {
           metadata {

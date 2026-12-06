@@ -1,4 +1,4 @@
-// m1spec-artifact: event bf73c9aa-e4ed-4e99-a903-e44f48e822a5/0fd9ffe9-83bc-41c7-b386-ff919ce9781f
+// m1spec-artifact: event 188e5774-97f1-48ee-b34e-2386843ad653/0fd9ffe9-83bc-41c7-b386-ff919ce9781f
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const event: EventContract = #{
   id: "0fd9ffe9-83bc-41c7-b386-ff919ce9781f",
   name: "AuthorizationVoided",
-  language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+  language: "188e5774-97f1-48ee-b34e-2386843ad653",
   languageName: "Payment",
   response: #{
     enabled: true,

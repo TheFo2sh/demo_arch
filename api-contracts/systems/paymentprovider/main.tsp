@@ -24,8 +24,8 @@ model VoidAuthorization200Response {
 }
 
 @tag("PaymentProvider")
-@tag("domainStoryId:12ec660b-5d7e-4b89-b69c-5db2febcd7ba")
-@tag("domainLanguageId:bf73c9aa-e4ed-4e99-a903-e44f48e822a5")
+@tag("domainStoryId:dfe4d1ff-a920-4f9d-9e33-c933c2610819")
+@tag("domainLanguageId:188e5774-97f1-48ee-b34e-2386843ad653")
 @tag("type:command")
 @tag("source:VoidAuthorization")
 @route("/charges/{chargeId}/void")
@@ -51,8 +51,8 @@ model RefundCharge200Response {
 }
 
 @tag("PaymentProvider")
-@tag("domainStoryId:12ec660b-5d7e-4b89-b69c-5db2febcd7ba")
-@tag("domainLanguageId:bf73c9aa-e4ed-4e99-a903-e44f48e822a5")
+@tag("domainStoryId:dfe4d1ff-a920-4f9d-9e33-c933c2610819")
+@tag("domainLanguageId:188e5774-97f1-48ee-b34e-2386843ad653")
 @tag("type:command")
 @tag("source:RefundCharge")
 @route("/charges/{chargeId}/refund")

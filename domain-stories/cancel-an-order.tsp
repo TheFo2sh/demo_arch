@@ -1,11 +1,11 @@
-// m1spec-artifact: domainStory 12ec660b-5d7e-4b89-b69c-5db2febcd7ba
+// m1spec-artifact: domainStory dfe4d1ff-a920-4f9d-9e33-c933c2610819
 import "../m1spec/main.tsp";
 
 using M1Spec;
 
 /** The domain story "Cancel an order", with the event model built from it. */
 const domainStory: DomainStory = #{
-  id: "12ec660b-5d7e-4b89-b69c-5db2febcd7ba",
+  id: "dfe4d1ff-a920-4f9d-9e33-c933c2610819",
   name: "Cancel an order",
   actors: #[
     #{
@@ -13,7 +13,7 @@ const domainStory: DomainStory = #{
       name: "Customer",
       icon: "Customer",
       item: #{
-        language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+        language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
         languageName: "Order",
         item: "13320991-ed01-4bc8-9bfc-44fefd2ffe95",
         itemName: "Customer",
@@ -24,7 +24,7 @@ const domainStory: DomainStory = #{
       name: "OrderManagementService",
       icon: "OrderManagementService",
       item: #{
-        language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+        language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
         languageName: "Order",
         item: "b938331f-d389-4bcc-9eb0-db49d6c32942",
         itemName: "OrderManagementService",
@@ -35,7 +35,7 @@ const domainStory: DomainStory = #{
       name: "FulfillmentService",
       icon: "FulfillmentService",
       item: #{
-        language: "720135b0-8a9e-4faf-b821-3c8d78db6777",
+        language: "9fbb5969-0a21-492c-aa77-1c39cfacb8dd",
         languageName: "Fulfillment",
         item: "84b778d9-6610-4e8f-9f90-00fea5531fe4",
         itemName: "FulfillmentService",
@@ -46,7 +46,7 @@ const domainStory: DomainStory = #{
       name: "PaymentService",
       icon: "PaymentService",
       item: #{
-        language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+        language: "188e5774-97f1-48ee-b34e-2386843ad653",
         languageName: "Payment",
         item: "ab4e4d67-c85b-41c4-946d-78cc67e38883",
         itemName: "PaymentService",
@@ -57,7 +57,7 @@ const domainStory: DomainStory = #{
       name: "PaymentProvider",
       icon: "PaymentProvider",
       item: #{
-        language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+        language: "188e5774-97f1-48ee-b34e-2386843ad653",
         languageName: "Payment",
         item: "1343d57f-c51f-4e91-8dd9-fc687cc85f4d",
         itemName: "PaymentProvider",
@@ -68,7 +68,7 @@ const domainStory: DomainStory = #{
       name: "InventoryService",
       icon: "InventoryService",
       item: #{
-        language: "e104e90b-3197-4bd4-8606-d1b971fe2bc8",
+        language: "ca80cc28-e3d5-4d38-8fed-a88de86b4ebb",
         languageName: "Inventory",
         item: "99a2cdbb-6c1b-4cf0-ae2f-3d6f0ac774b5",
         itemName: "InventoryService",
@@ -81,7 +81,7 @@ const domainStory: DomainStory = #{
       name: "Order",
       icon: "Order",
       item: #{
-        language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+        language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
         languageName: "Order",
         item: "21e58e27-7cc8-4d43-ada6-1438017373f6",
         itemName: "Order",
@@ -92,7 +92,7 @@ const domainStory: DomainStory = #{
       name: "Fulfillment",
       icon: "Fulfillment",
       item: #{
-        language: "720135b0-8a9e-4faf-b821-3c8d78db6777",
+        language: "9fbb5969-0a21-492c-aa77-1c39cfacb8dd",
         languageName: "Fulfillment",
         item: "8bada9b5-2643-40b9-b887-56059b777614",
         itemName: "Fulfillment",
@@ -103,7 +103,7 @@ const domainStory: DomainStory = #{
       name: "Payment",
       icon: "Payment",
       item: #{
-        language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+        language: "188e5774-97f1-48ee-b34e-2386843ad653",
         languageName: "Payment",
         item: "ae237997-1113-4fd8-89c7-0f1114136289",
         itemName: "Payment",
@@ -114,7 +114,7 @@ const domainStory: DomainStory = #{
       name: "StockReservation",
       icon: "StockReservation",
       item: #{
-        language: "e104e90b-3197-4bd4-8606-d1b971fe2bc8",
+        language: "ca80cc28-e3d5-4d38-8fed-a88de86b4ebb",
         languageName: "Inventory",
         item: "48d7d33b-189d-4856-ae63-de6df67a1fc8",
         itemName: "StockReservation",
@@ -125,7 +125,7 @@ const domainStory: DomainStory = #{
       name: "Order",
       icon: "Order",
       item: #{
-        language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+        language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
         languageName: "Order",
         item: "21e58e27-7cc8-4d43-ada6-1438017373f6",
         itemName: "Order",
@@ -206,7 +206,7 @@ const domainStory: DomainStory = #{
         system: "b938331f-d389-4bcc-9eb0-db49d6c32942",
         systemName: "OrderManagementService",
         item: #{
-          language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+          language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
           languageName: "Order",
           item: "3f82318c-9140-4fea-ac41-21290be41c1f",
           itemName: "CancelOrder",
@@ -219,7 +219,7 @@ const domainStory: DomainStory = #{
         system: "b938331f-d389-4bcc-9eb0-db49d6c32942",
         systemName: "OrderManagementService",
         item: #{
-          language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+          language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
           languageName: "Order",
           item: "b878a293-09ad-4892-a819-8e629edfb07c",
           itemName: "OrderCanceled",
@@ -232,7 +232,7 @@ const domainStory: DomainStory = #{
         system: "84b778d9-6610-4e8f-9f90-00fea5531fe4",
         systemName: "FulfillmentService",
         item: #{
-          language: "720135b0-8a9e-4faf-b821-3c8d78db6777",
+          language: "9fbb5969-0a21-492c-aa77-1c39cfacb8dd",
           languageName: "Fulfillment",
           item: "653488cb-417e-4efc-b2f4-4cb6f3fbb769",
           itemName: "CancelFulfillment",
@@ -245,7 +245,7 @@ const domainStory: DomainStory = #{
         system: "84b778d9-6610-4e8f-9f90-00fea5531fe4",
         systemName: "FulfillmentService",
         item: #{
-          language: "720135b0-8a9e-4faf-b821-3c8d78db6777",
+          language: "9fbb5969-0a21-492c-aa77-1c39cfacb8dd",
           languageName: "Fulfillment",
           item: "c9f2915d-f340-4e0c-9e63-731bdae7c6fb",
           itemName: "FulfillmentCanceled",
@@ -258,7 +258,7 @@ const domainStory: DomainStory = #{
         system: "ab4e4d67-c85b-41c4-946d-78cc67e38883",
         systemName: "PaymentService",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "80a18fd4-96c5-478f-a61c-fd64ea24fb32",
           itemName: "CancelPayment",
@@ -271,7 +271,7 @@ const domainStory: DomainStory = #{
         system: "ab4e4d67-c85b-41c4-946d-78cc67e38883",
         systemName: "PaymentService",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "d318b2af-31cf-40a7-a8d3-e6a914bed26b",
           itemName: "PaymentCanceled",
@@ -284,7 +284,7 @@ const domainStory: DomainStory = #{
         system: "1343d57f-c51f-4e91-8dd9-fc687cc85f4d",
         systemName: "PaymentProvider",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "87bb4d5e-855b-4889-bddf-899bfb83e87e",
           itemName: "VoidAuthorization",
@@ -297,7 +297,7 @@ const domainStory: DomainStory = #{
         system: "1343d57f-c51f-4e91-8dd9-fc687cc85f4d",
         systemName: "PaymentProvider",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "0fd9ffe9-83bc-41c7-b386-ff919ce9781f",
           itemName: "AuthorizationVoided",
@@ -310,7 +310,7 @@ const domainStory: DomainStory = #{
         system: "ab4e4d67-c85b-41c4-946d-78cc67e38883",
         systemName: "PaymentService",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "14acfab0-aa76-431f-a754-c276b43cd742",
           itemName: "RefundPayment",
@@ -323,7 +323,7 @@ const domainStory: DomainStory = #{
         system: "ab4e4d67-c85b-41c4-946d-78cc67e38883",
         systemName: "PaymentService",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "aed10c8f-f3e2-47b3-bf06-8b19b683fb83",
           itemName: "RefundRequested",
@@ -336,7 +336,7 @@ const domainStory: DomainStory = #{
         system: "1343d57f-c51f-4e91-8dd9-fc687cc85f4d",
         systemName: "PaymentProvider",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "9a8468d1-9b9b-48dd-a4fe-c6d396666a36",
           itemName: "RefundCharge",
@@ -349,7 +349,7 @@ const domainStory: DomainStory = #{
         system: "1343d57f-c51f-4e91-8dd9-fc687cc85f4d",
         systemName: "PaymentProvider",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "c2a7ba82-9886-45cb-b944-32f2d2b5417d",
           itemName: "ChargeRefunded",
@@ -362,7 +362,7 @@ const domainStory: DomainStory = #{
         system: "1343d57f-c51f-4e91-8dd9-fc687cc85f4d",
         systemName: "PaymentProvider",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "f5f255f5-16a1-4953-8b8f-52403fff4830",
           itemName: "RefundDeclined",
@@ -375,7 +375,7 @@ const domainStory: DomainStory = #{
         system: "ab4e4d67-c85b-41c4-946d-78cc67e38883",
         systemName: "PaymentService",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "81859837-4af9-4862-b1f7-3aabdd55d31a",
           itemName: "RecordRefund",
@@ -388,7 +388,7 @@ const domainStory: DomainStory = #{
         system: "ab4e4d67-c85b-41c4-946d-78cc67e38883",
         systemName: "PaymentService",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "2249075a-6f33-42db-b409-b08f23842faf",
           itemName: "RefundSucceeded",
@@ -401,7 +401,7 @@ const domainStory: DomainStory = #{
         system: "ab4e4d67-c85b-41c4-946d-78cc67e38883",
         systemName: "PaymentService",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "a56fc404-1b75-4551-a56a-84cf28910d42",
           itemName: "RefundFailed",
@@ -414,7 +414,7 @@ const domainStory: DomainStory = #{
         system: "99a2cdbb-6c1b-4cf0-ae2f-3d6f0ac774b5",
         systemName: "InventoryService",
         item: #{
-          language: "e104e90b-3197-4bd4-8606-d1b971fe2bc8",
+          language: "ca80cc28-e3d5-4d38-8fed-a88de86b4ebb",
           languageName: "Inventory",
           item: "93d9093e-6b77-4427-8791-b8ca8ebb2526",
           itemName: "ReleaseStockReservation",
@@ -427,7 +427,7 @@ const domainStory: DomainStory = #{
         system: "99a2cdbb-6c1b-4cf0-ae2f-3d6f0ac774b5",
         systemName: "InventoryService",
         item: #{
-          language: "e104e90b-3197-4bd4-8606-d1b971fe2bc8",
+          language: "ca80cc28-e3d5-4d38-8fed-a88de86b4ebb",
           languageName: "Inventory",
           item: "d8a4bebb-ea68-433e-a5b7-5f9cde27c97c",
           itemName: "StockReservationReleased",
@@ -440,7 +440,7 @@ const domainStory: DomainStory = #{
         system: "b938331f-d389-4bcc-9eb0-db49d6c32942",
         systemName: "OrderManagementService",
         item: #{
-          language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+          language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
           languageName: "Order",
           item: "6720db30-8bc4-4766-9708-ef26f3fdb697",
           itemName: "ViewCustomerOrders",
@@ -453,7 +453,7 @@ const domainStory: DomainStory = #{
         system: "b938331f-d389-4bcc-9eb0-db49d6c32942",
         systemName: "OrderManagementService",
         item: #{
-          language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+          language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
           languageName: "Order",
           item: "4cbc1bbf-b0fb-41bc-9723-a9af1da64618",
           itemName: "OrderPlaced",
@@ -466,7 +466,7 @@ const domainStory: DomainStory = #{
         system: "b938331f-d389-4bcc-9eb0-db49d6c32942",
         systemName: "OrderManagementService",
         item: #{
-          language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+          language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
           languageName: "Order",
           item: "86779b50-4b7a-4841-a2c7-d3397d2098c0",
           itemName: "OrderClosed",
@@ -486,7 +486,7 @@ const domainStory: DomainStory = #{
         system: "84b778d9-6610-4e8f-9f90-00fea5531fe4",
         systemName: "FulfillmentService",
         item: #{
-          language: "720135b0-8a9e-4faf-b821-3c8d78db6777",
+          language: "9fbb5969-0a21-492c-aa77-1c39cfacb8dd",
           languageName: "Fulfillment",
           item: "933a6a0d-37f3-457d-9c1a-8989e14f826d",
           itemName: "Cancel fulfillment for canceled orders",
@@ -499,7 +499,7 @@ const domainStory: DomainStory = #{
         system: "ab4e4d67-c85b-41c4-946d-78cc67e38883",
         systemName: "PaymentService",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "9632c4b8-1e27-46ff-87a2-d7f38d30f5de",
           itemName: "Cancel or refund payment for canceled orders",
@@ -512,7 +512,7 @@ const domainStory: DomainStory = #{
         system: "1343d57f-c51f-4e91-8dd9-fc687cc85f4d",
         systemName: "PaymentProvider",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "e4071a82-13d9-4cc5-ae1c-a7bc5545aa0f",
           itemName: "Void canceled authorizations",
@@ -525,7 +525,7 @@ const domainStory: DomainStory = #{
         system: "1343d57f-c51f-4e91-8dd9-fc687cc85f4d",
         systemName: "PaymentProvider",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "cff374ed-595f-4249-82c6-71b4375df614",
           itemName: "Pay back requested refunds",
@@ -538,7 +538,7 @@ const domainStory: DomainStory = #{
         system: "ab4e4d67-c85b-41c4-946d-78cc67e38883",
         systemName: "PaymentService",
         item: #{
-          language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+          language: "188e5774-97f1-48ee-b34e-2386843ad653",
           languageName: "Payment",
           item: "abbc011f-a80f-43e7-9b65-e9737b8b4253",
           itemName: "Record refund results",
@@ -551,7 +551,7 @@ const domainStory: DomainStory = #{
         system: "99a2cdbb-6c1b-4cf0-ae2f-3d6f0ac774b5",
         systemName: "InventoryService",
         item: #{
-          language: "e104e90b-3197-4bd4-8606-d1b971fe2bc8",
+          language: "ca80cc28-e3d5-4d38-8fed-a88de86b4ebb",
           languageName: "Inventory",
           item: "5a00a071-6c5b-4da2-bf78-b21c858ce56e",
           itemName: "Release reservations for canceled orders",
@@ -571,7 +571,7 @@ const domainStory: DomainStory = #{
         system: "b938331f-d389-4bcc-9eb0-db49d6c32942",
         systemName: "OrderManagementService",
         item: #{
-          language: "cca66d7d-51c2-4c25-8406-d782d7a04879",
+          language: "6a5cecc2-b92a-4caf-9f3a-7bc09694449e",
           languageName: "Order",
           item: "13320991-ed01-4bc8-9bfc-44fefd2ffe95",
           itemName: "Customer",

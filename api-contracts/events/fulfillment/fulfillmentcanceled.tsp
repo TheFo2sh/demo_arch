@@ -1,4 +1,4 @@
-// m1spec-artifact: event 720135b0-8a9e-4faf-b821-3c8d78db6777/c9f2915d-f340-4e0c-9e63-731bdae7c6fb
+// m1spec-artifact: event 9fbb5969-0a21-492c-aa77-1c39cfacb8dd/c9f2915d-f340-4e0c-9e63-731bdae7c6fb
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const event: EventContract = #{
   id: "c9f2915d-f340-4e0c-9e63-731bdae7c6fb",
   name: "FulfillmentCanceled",
-  language: "720135b0-8a9e-4faf-b821-3c8d78db6777",
+  language: "9fbb5969-0a21-492c-aa77-1c39cfacb8dd",
   languageName: "Fulfillment",
   response: #{
     enabled: false,

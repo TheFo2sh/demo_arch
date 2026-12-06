@@ -1,4 +1,4 @@
-// m1spec-artifact: command bf73c9aa-e4ed-4e99-a903-e44f48e822a5/2dd8484e-40ac-4983-ad4c-7e4410f49c66
+// m1spec-artifact: command 188e5774-97f1-48ee-b34e-2386843ad653/2dd8484e-40ac-4983-ad4c-7e4410f49c66
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const command: CommandContract = #{
   id: "2dd8484e-40ac-4983-ad4c-7e4410f49c66",
   name: "ViewPaymentStatus",
-  language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+  language: "188e5774-97f1-48ee-b34e-2386843ad653",
   languageName: "Payment",
   rest: #{
     enabled: true,

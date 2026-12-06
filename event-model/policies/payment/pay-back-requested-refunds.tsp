@@ -1,4 +1,4 @@
-// m1spec-artifact: policy bf73c9aa-e4ed-4e99-a903-e44f48e822a5/cff374ed-595f-4249-82c6-71b4375df614
+// m1spec-artifact: policy 188e5774-97f1-48ee-b34e-2386843ad653/cff374ed-595f-4249-82c6-71b4375df614
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const policy: PolicyRules = #{
   id: "cff374ed-595f-4249-82c6-71b4375df614",
   name: "Pay back requested refunds",
-  language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+  language: "188e5774-97f1-48ee-b34e-2386843ad653",
   languageName: "Payment",
   reactions: #[
     #{

@@ -1,4 +1,4 @@
-// m1spec-artifact: command bf73c9aa-e4ed-4e99-a903-e44f48e822a5/87bb4d5e-855b-4889-bddf-899bfb83e87e
+// m1spec-artifact: command 188e5774-97f1-48ee-b34e-2386843ad653/87bb4d5e-855b-4889-bddf-899bfb83e87e
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const command: CommandContract = #{
   id: "87bb4d5e-855b-4889-bddf-899bfb83e87e",
   name: "VoidAuthorization",
-  language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+  language: "188e5774-97f1-48ee-b34e-2386843ad653",
   languageName: "Payment",
   rest: #{
     enabled: true,
