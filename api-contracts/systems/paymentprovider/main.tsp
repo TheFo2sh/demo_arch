@@ -1,5 +1,6 @@
 // m1spec-artifact: systemContract 1343d57f-c51f-4e91-8dd9-fc687cc85f4d
-// The API contract of the system "PaymentProvider", as M1Spec publishes it. Written by M1Spec: not read back.
+// The API contract of the system "PaymentProvider", as M1Spec publishes it: each operation is a command's contract.
+// Add, change or remove operations here and M1Spec brings them into the commands when you bring the changes in.
 
 import "@typespec/http";
 using TypeSpec.Http;

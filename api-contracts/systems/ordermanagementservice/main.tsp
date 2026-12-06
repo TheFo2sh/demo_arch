@@ -1,5 +1,6 @@
 // m1spec-artifact: systemContract b938331f-d389-4bcc-9eb0-db49d6c32942
-// The API contract of the system "OrderManagementService", as M1Spec publishes it. Written by M1Spec: not read back.
+// The API contract of the system "OrderManagementService", as M1Spec publishes it: each operation is a command's contract.
+// Add, change or remove operations here and M1Spec brings them into the commands when you bring the changes in.
 
 import "@typespec/http";
 using TypeSpec.Http;
