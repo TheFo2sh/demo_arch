@@ -1,5 +1,6 @@
 // m1spec-artifact: systemContract ab4e4d67-c85b-41c4-946d-78cc67e38883
-// The API contract of the system "PaymentService", as M1Spec publishes it. Written by M1Spec: not read back.
+// The API contract of the system "PaymentService", as M1Spec publishes it: each operation is a command's contract.
+// Add, change or remove operations here and M1Spec brings them into the commands when you bring the changes in.
 
 import "@typespec/http";
 using TypeSpec.Http;
@@ -96,20 +97,6 @@ model RefundPayment200Response {
 @post
 op RefundPayment(@path paymentId: string, @body body: RefundPaymentInput): RefundPayment200Response;
 
-model ViewPaymentStatusOutput {
-  paymentId: string;
-  status: PaymentStatus;
-}
-
-@tag("PaymentService")
-@tag("domainStoryId:12ec660b-5d7e-4b89-b69c-5db2febcd7ba")
-@tag("domainLanguageId:bf73c9aa-e4ed-4e99-a903-e44f48e822a5")
-@tag("type:command")
-@tag("source:ViewPaymentStatus")
-@route("/payments/{paymentId}/status")
-@get
-op ViewPaymentStatus(@path paymentId: string): ViewPaymentStatusOutput;
-
 model RecordRefundInput {
   result: RefundResult;
 }
@@ -132,3 +119,19 @@ model RecordRefund200Response {
 @route("/refunds/{refundId}/record-result")
 @post
 op RecordRefund(@path refundId: string, @body body: RecordRefundInput): RecordRefund200Response;
+
+model ViewPaymentStatusInput {}
+
+model ViewPaymentStatusOutput {
+  paymentId: string;
+  status: PaymentStatus;
+}
+
+@tag("PaymentService")
+@tag("domainStoryId:12ec660b-5d7e-4b89-b69c-5db2febcd7ba")
+@tag("domainLanguageId:bf73c9aa-e4ed-4e99-a903-e44f48e822a5")
+@tag("type:command")
+@tag("source:ViewPaymentStatus")
+@route("/payments/{paymentId}/status")
+@get
+op ViewPaymentStatus(@path paymentId: string): ViewPaymentStatusOutput;

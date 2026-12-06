@@ -31,11 +31,9 @@ model output {
 model `context` {}
 
 enum PaymentStatus {
-  Pending: "pending",
-  Authorized: "authorized",
-  Captured: "captured",
-  PartiallyRefunded: "partially_refunded",
-  Refunded: "refunded",
-  Failed: "failed",
-  Canceled: "canceled",
+  created,
+  authorized,
+  failed,
+  captured,
+  canceled,
 }

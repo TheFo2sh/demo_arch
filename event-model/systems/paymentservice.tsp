@@ -121,5 +121,15 @@ const system: SystemColumns = #{
       ],
       publishedAt: "2026-12-06T11:34:49.966Z",
     },
+    #{
+      language: "bf73c9aa-e4ed-4e99-a903-e44f48e822a5",
+      command: "2dd8484e-40ac-4983-ad4c-7e4410f49c66",
+      name: "ViewPaymentStatus",
+      story: "12ec660b-5d7e-4b89-b69c-5db2febcd7ba",
+      method: "GET",
+      url: "/payments/{paymentId}/status",
+      payload: "model input {\n  paymentId: string;\n}\n\nmodel computed {}\n\nmodel output {\n  paymentId: string;\n  status: PaymentStatus;\n}\n\nmodel `context` {}\n\nenum PaymentStatus {\n  created,\n  authorized,\n  failed,\n  captured,\n  canceled,\n}",
+      publishedAt: "2026-12-06T12:07:31.537Z",
+    },
   ],
 };
