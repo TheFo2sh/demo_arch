@@ -1,0 +1,1 @@
+Regional virtual network containing the private subnets selected for the EKS control-plane ENIs and Outposts subnet.

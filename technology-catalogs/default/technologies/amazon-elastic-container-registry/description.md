@@ -1,0 +1,1 @@
+Container image registry reachable from private subnets through a VPC endpoint when there is no internet path.

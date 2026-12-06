@@ -42,3 +42,4 @@ The architecture runs in an AWS Region and Outposts rack. An Amazon EKS on AWS O
 - `api-contracts/` — command and event contracts.
 - `c4/` — the C4 architecture specification and model.
 - `m1spec/` — M1Spec's schema and decorators for the repository artifacts.
+- `technology-catalogs/` — technology catalogs and their technology documentation.

@@ -1,0 +1,1 @@
+Receives the CloudWatch metrics supported by AWS Outposts.

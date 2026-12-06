@@ -1,0 +1,1 @@
+AWS object storage reachable from private subnets through a VPC endpoint when there is no internet path.

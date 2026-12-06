@@ -1,0 +1,1 @@
+Outposts rack extending AWS infrastructure to the on-premises location; its local gateway connects nodes to the local network.

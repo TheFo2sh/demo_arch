@@ -1,0 +1,1 @@
+Regional managed Kubernetes control plane with private access and managed network interfaces in selected VPC subnets.

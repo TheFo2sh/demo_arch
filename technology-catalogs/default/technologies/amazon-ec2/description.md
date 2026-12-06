@@ -1,0 +1,1 @@
+Compute platform for the self-managed Amazon EKS node group running on the Outposts rack.

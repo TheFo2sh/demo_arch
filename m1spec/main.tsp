@@ -8,3 +8,5 @@ import "./domain-language.tsp";
 import "./domain-story.tsp";
 import "./event-model.tsp";
 import "./pattern-language.tsp";
+import "./technology-catalog.tsp";
+import "./c4.tsp";
