@@ -97,7 +97,13 @@ const domainLanguage: DomainLanguage = #{
     },
   ],
   policies: #[],
-  triggers: #[],
+  triggers: #[
+    #{
+      id: "66e7ea78-ee88-4257-b465-ac08c112b5d9",
+      name: "TimeTrigger",
+      icon: "/iconify/mdi/clock-outline.svg",
+    },
+  ],
   datastores: #[],
   template: #{
     repository: "https://github.com/TheFo2sh/OpenBusinessSpec",
