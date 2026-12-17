@@ -12,6 +12,7 @@ const technology: Technology = #{
   description: "description.md",
   vendor: "F5",
   url: "https://nginx.org/",
+  icon: "/iconify/material-icon-theme/nginx.svg",
   classification: #{
     types: #[
       "managedService",
@@ -20,7 +21,13 @@ const technology: Technology = #{
     hosts: #[],
     decidedBy: "user",
   },
-  usageGuides: #[],
+  usageGuides: #[
+    #{
+      packageManager: "other",
+      package: "library/nginx",
+      file: "guides/other--library-nginx.md",
+    },
+  ],
   configurations: #[],
   decisions: #[],
 };
