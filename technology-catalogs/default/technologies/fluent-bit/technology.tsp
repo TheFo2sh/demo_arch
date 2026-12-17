@@ -12,6 +12,7 @@ const technology: Technology = #{
   description: "description.md",
   vendor: "Fluent Bit",
   url: "https://fluentbit.io/",
+  icon: "/iconify/thesvg/fluent-bit.svg",
   classification: #{
     types: #[
       "managedService",
