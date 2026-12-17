@@ -14,7 +14,7 @@ const policy: PolicyRules = #{
       event: "9dac36f2-c561-4c76-9b1f-450b837b68dd",
       rules: #[
         #{
-          id: "713adc28-2c3a-4efd-9413-a826b1b5b3c8",
+          id: "8f3f1cc3-5efe-47f2-a3d0-23b400544055",
           command: "51a18650-4d06-4c10-be53-a1945a2082cf",
           commandName: "ReserveStock",
         },
