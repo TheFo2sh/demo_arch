@@ -1,0 +1,1 @@
+Application Load Balancer distributes traffic across Varnish pods through Kubernetes ingress.

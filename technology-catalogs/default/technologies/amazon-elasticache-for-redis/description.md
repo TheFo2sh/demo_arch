@@ -1,0 +1,1 @@
+Redis caching layer for the Magento application and database.

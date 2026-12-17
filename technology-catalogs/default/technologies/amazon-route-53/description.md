@@ -1,0 +1,1 @@
+Provides DNS configuration for the Magento store.

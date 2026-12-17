@@ -1,0 +1,1 @@
+Trains a private recommendation model and hosts its activated solution and campaign in the AWS account.

@@ -1,0 +1,1 @@
+Open-source log collector that forwards application logs to OpenSearch Data Prepper.

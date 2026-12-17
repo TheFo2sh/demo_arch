@@ -1,0 +1,1 @@
+Managed metrics store for metrics received from AWS Distro for OpenTelemetry scrapers.

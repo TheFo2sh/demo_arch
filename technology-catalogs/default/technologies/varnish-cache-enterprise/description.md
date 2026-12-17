@@ -1,0 +1,1 @@
+Varnish Cache enterprise version used for the full-page cache pods.

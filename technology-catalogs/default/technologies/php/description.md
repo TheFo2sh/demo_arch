@@ -1,0 +1,1 @@
+Application runtime included in each Magento pod.

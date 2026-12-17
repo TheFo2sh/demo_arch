@@ -1,0 +1,1 @@
+Relational database option for Magento, shown with a primary and replica.

@@ -1,0 +1,1 @@
+Web server included in each Magento pod.

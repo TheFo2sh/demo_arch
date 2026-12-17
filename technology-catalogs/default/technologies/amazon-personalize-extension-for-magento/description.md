@@ -1,0 +1,1 @@
+Exports historical user data and exchanges real-time interaction indicators and recommendations with Amazon Personalize.

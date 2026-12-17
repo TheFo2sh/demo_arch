@@ -1,0 +1,1 @@
+Managed visualization service for interactive dashboards using OpenSearch and Prometheus data sources.

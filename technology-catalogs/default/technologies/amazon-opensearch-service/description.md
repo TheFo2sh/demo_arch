@@ -1,0 +1,1 @@
+Managed search for the Magento product catalog.

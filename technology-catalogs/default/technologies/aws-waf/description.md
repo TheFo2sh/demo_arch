@@ -1,0 +1,1 @@
+Protects Magento against common web exploits.

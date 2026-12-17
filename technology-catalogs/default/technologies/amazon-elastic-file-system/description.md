@@ -1,0 +1,1 @@
+Shared configuration for Varnish and shared media assets for Magento pods.

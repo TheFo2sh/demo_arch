@@ -1,0 +1,1 @@
+Magento e-commerce application; the source allows either the Open Source or Commerce edition.

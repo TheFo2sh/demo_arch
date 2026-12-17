@@ -1,0 +1,1 @@
+Content delivery network for static and dynamic Magento web content.

@@ -1,0 +1,1 @@
+Open-source collector that transforms and enriches logs and traces before forwarding them to Amazon OpenSearch Service.
