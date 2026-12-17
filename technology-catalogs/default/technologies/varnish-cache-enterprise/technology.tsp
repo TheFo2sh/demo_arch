@@ -12,6 +12,7 @@ const technology: Technology = #{
   description: "description.md",
   vendor: "Varnish Software",
   url: "https://www.varnish-software.com/products/varnish-enterprise/",
+  icon: "https://avatars3.githubusercontent.com/varnish",
   classification: #{
     types: #[
       "managedService",
@@ -20,7 +21,13 @@ const technology: Technology = #{
     hosts: #[],
     decidedBy: "user",
   },
-  usageGuides: #[],
+  usageGuides: #[
+    #{
+      packageManager: "terraform",
+      package: "varnish/varnish",
+      file: "guides/terraform--varnish-varnish.md",
+    },
+  ],
   configurations: #[],
   decisions: #[],
 };
