@@ -12,6 +12,7 @@ const technology: Technology = #{
   description: "description.md",
   vendor: "The PHP Group",
   url: "https://www.php.net/",
+  icon: "/iconify/material-symbols/php.svg",
   classification: #{
     types: #[
       "library",
@@ -19,7 +20,13 @@ const technology: Technology = #{
     hosts: #[],
     decidedBy: "user",
   },
-  usageGuides: #[],
+  usageGuides: #[
+    #{
+      packageManager: "other",
+      package: "library/php",
+      file: "guides/other--library-php.md",
+    },
+  ],
   configurations: #[],
   decisions: #[],
 };
