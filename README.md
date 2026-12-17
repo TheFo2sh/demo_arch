@@ -16,6 +16,7 @@ This repository describes the demo domain through its domain languages and archi
 
 - **Cancel an order** in the Order domain language.
 - **Shop and fill a cart** in the ShoppingCart domain language.
+- **Shop and fill a cart2** in the ShoppingCart domain language.
 
 ## Systems and their APIs
 
