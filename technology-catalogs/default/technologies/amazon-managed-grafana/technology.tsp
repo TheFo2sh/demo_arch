@@ -12,6 +12,7 @@ const technology: Technology = #{
   description: "description.md",
   vendor: "Amazon Web Services",
   url: "https://aws.amazon.com/grafana/",
+  icon: "https://registry.terraform.io/images/providers/aws.png",
   classification: #{
     types: #[
       "managedService",
@@ -22,7 +23,13 @@ const technology: Technology = #{
     ],
     decidedBy: "user",
   },
-  usageGuides: #[],
+  usageGuides: #[
+    #{
+      packageManager: "terraform",
+      package: "hashicorp/aws",
+      file: "guides/terraform--hashicorp-aws.md",
+    },
+  ],
   configurations: #[],
   decisions: #[],
 };
