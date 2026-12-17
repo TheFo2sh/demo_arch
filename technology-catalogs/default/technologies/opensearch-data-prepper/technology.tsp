@@ -12,6 +12,7 @@ const technology: Technology = #{
   description: "description.md",
   vendor: "OpenSearch Project",
   url: "https://opensearch.org/docs/latest/data-prepper/",
+  icon: "/iconify/tdesign/data.svg",
   classification: #{
     types: #[
       "managedService",
