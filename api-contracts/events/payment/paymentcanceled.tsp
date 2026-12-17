@@ -1,4 +1,4 @@
-// m1spec-artifact: event 3f38fba9-df90-4e90-a85c-f90a2f9008ec/d318b2af-31cf-40a7-a8d3-e6a914bed26b
+// m1spec-artifact: event 792adce0-3a6d-4fcf-a56d-3b173c8efaff/d318b2af-31cf-40a7-a8d3-e6a914bed26b
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const event: EventContract = #{
   id: "d318b2af-31cf-40a7-a8d3-e6a914bed26b",
   name: "PaymentCanceled",
-  language: "3f38fba9-df90-4e90-a85c-f90a2f9008ec",
+  language: "792adce0-3a6d-4fcf-a56d-3b173c8efaff",
   languageName: "Payment",
   response: #{
     enabled: true,

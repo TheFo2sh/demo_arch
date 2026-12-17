@@ -1,11 +1,11 @@
-// m1spec-artifact: technologyCatalog dc70f057-bf89-437f-801f-b5cb5b89f572
+// m1spec-artifact: technologyCatalog f8f575cf-63f6-475d-ad47-fc61a6e7ee33
 import "../../m1spec/main.tsp";
 
 using M1Spec;
 
 /** The technology catalog "Default": its technologies are the files of technologies/ beside this one. */
 const catalog: TechnologyCatalog = #{
-  id: "dc70f057-bf89-437f-801f-b5cb5b89f572",
+  id: "f8f575cf-63f6-475d-ad47-fc61a6e7ee33",
   name: "Default",
   packageManagers: #[
     "nuget",

@@ -1,4 +1,4 @@
-// m1spec-artifact: command 3f38fba9-df90-4e90-a85c-f90a2f9008ec/80a18fd4-96c5-478f-a61c-fd64ea24fb32
+// m1spec-artifact: command 792adce0-3a6d-4fcf-a56d-3b173c8efaff/80a18fd4-96c5-478f-a61c-fd64ea24fb32
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const command: CommandContract = #{
   id: "80a18fd4-96c5-478f-a61c-fd64ea24fb32",
   name: "CancelPayment",
-  language: "3f38fba9-df90-4e90-a85c-f90a2f9008ec",
+  language: "792adce0-3a6d-4fcf-a56d-3b173c8efaff",
   languageName: "Payment",
   rest: #{
     enabled: true,

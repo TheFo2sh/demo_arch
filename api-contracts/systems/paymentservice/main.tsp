@@ -67,8 +67,8 @@ model CancelPayment200Response {
 }
 
 @tag("PaymentService")
-@tag("domainStoryId:4f8fa57e-cdfd-4769-b80e-86c83174432e")
-@tag("domainLanguageId:3f38fba9-df90-4e90-a85c-f90a2f9008ec")
+@tag("domainStoryId:0d515faa-9f4a-4f8c-867e-8b2238998012")
+@tag("domainLanguageId:792adce0-3a6d-4fcf-a56d-3b173c8efaff")
 @tag("type:command")
 @tag("source:CancelPayment")
 @route("/payments/{paymentId}/cancel")
@@ -89,8 +89,8 @@ model RefundPayment200Response {
 }
 
 @tag("PaymentService")
-@tag("domainStoryId:4f8fa57e-cdfd-4769-b80e-86c83174432e")
-@tag("domainLanguageId:3f38fba9-df90-4e90-a85c-f90a2f9008ec")
+@tag("domainStoryId:0d515faa-9f4a-4f8c-867e-8b2238998012")
+@tag("domainLanguageId:792adce0-3a6d-4fcf-a56d-3b173c8efaff")
 @tag("type:command")
 @tag("source:RefundPayment")
 @route("/payments/{paymentId}/refund")
@@ -112,8 +112,8 @@ model RecordRefund200Response {
 }
 
 @tag("PaymentService")
-@tag("domainStoryId:4f8fa57e-cdfd-4769-b80e-86c83174432e")
-@tag("domainLanguageId:3f38fba9-df90-4e90-a85c-f90a2f9008ec")
+@tag("domainStoryId:0d515faa-9f4a-4f8c-867e-8b2238998012")
+@tag("domainLanguageId:792adce0-3a6d-4fcf-a56d-3b173c8efaff")
 @tag("type:command")
 @tag("source:RecordRefund")
 @route("/refunds/{refundId}/record-result")
@@ -128,8 +128,8 @@ model ViewPaymentStatusOutput {
 }
 
 @tag("PaymentService")
-@tag("domainStoryId:4f8fa57e-cdfd-4769-b80e-86c83174432e")
-@tag("domainLanguageId:3f38fba9-df90-4e90-a85c-f90a2f9008ec")
+@tag("domainStoryId:0d515faa-9f4a-4f8c-867e-8b2238998012")
+@tag("domainLanguageId:792adce0-3a6d-4fcf-a56d-3b173c8efaff")
 @tag("type:command")
 @tag("source:ViewPaymentStatus")
 @route("/payments/{paymentId}/status")

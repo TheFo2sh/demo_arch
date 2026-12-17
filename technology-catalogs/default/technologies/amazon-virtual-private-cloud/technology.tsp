@@ -1,4 +1,4 @@
-// m1spec-artifact: technology dc70f057-bf89-437f-801f-b5cb5b89f572/78ed66cd-048c-4637-9f95-d5809da69d5c
+// m1spec-artifact: technology f8f575cf-63f6-475d-ad47-fc61a6e7ee33/78ed66cd-048c-4637-9f95-d5809da69d5c
 import "../../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -6,7 +6,7 @@ using M1Spec;
 /** The technology "Amazon Virtual Private Cloud" of the catalog "Default": its texts are the files beside this one. */
 const technology: Technology = #{
   id: "78ed66cd-048c-4637-9f95-d5809da69d5c",
-  catalog: "dc70f057-bf89-437f-801f-b5cb5b89f572",
+  catalog: "f8f575cf-63f6-475d-ad47-fc61a6e7ee33",
   catalogName: "Default",
   name: "Amazon Virtual Private Cloud",
   description: "description.md",

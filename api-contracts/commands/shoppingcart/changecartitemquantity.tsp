@@ -1,4 +1,4 @@
-// m1spec-artifact: command 7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c/4a8473f6-2da0-42ab-99ed-2dafc66119a7
+// m1spec-artifact: command 0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7/4a8473f6-2da0-42ab-99ed-2dafc66119a7
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,13 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "4a8473f6-2da0-42ab-99ed-2dafc66119a7",
   name: "ChangeCartItemQuantity",
-  language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+  language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
   languageName: "ShoppingCart",
   rest: #{
     enabled: true,
     method: "PATCH",
     url: "/carts/items/quantity",
   },
+  restDecidedBy: "user",
 };
 
 model input {

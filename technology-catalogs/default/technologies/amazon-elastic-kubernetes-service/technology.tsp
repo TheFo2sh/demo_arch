@@ -1,4 +1,4 @@
-// m1spec-artifact: technology dc70f057-bf89-437f-801f-b5cb5b89f572/bb232c63-a686-4bef-8181-67432b48c990
+// m1spec-artifact: technology f8f575cf-63f6-475d-ad47-fc61a6e7ee33/bb232c63-a686-4bef-8181-67432b48c990
 import "../../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -6,7 +6,7 @@ using M1Spec;
 /** The technology "Amazon Elastic Kubernetes Service" of the catalog "Default": its texts are the files beside this one. */
 const technology: Technology = #{
   id: "bb232c63-a686-4bef-8181-67432b48c990",
-  catalog: "dc70f057-bf89-437f-801f-b5cb5b89f572",
+  catalog: "f8f575cf-63f6-475d-ad47-fc61a6e7ee33",
   catalogName: "Default",
   name: "Amazon Elastic Kubernetes Service",
   description: "description.md",

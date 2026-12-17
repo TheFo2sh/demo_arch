@@ -1,4 +1,4 @@
-// m1spec-artifact: command aadddaec-8517-4722-bfec-47f5bb0b1c14/fd1bc699-f72e-4e12-b2f0-b0958bbeb080
+// m1spec-artifact: command 47be1438-de37-4c4d-8893-8f55ad14b935/fd1bc699-f72e-4e12-b2f0-b0958bbeb080
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const command: CommandContract = #{
   id: "fd1bc699-f72e-4e12-b2f0-b0958bbeb080",
   name: "PlaceOrder",
-  language: "aadddaec-8517-4722-bfec-47f5bb0b1c14",
+  language: "47be1438-de37-4c4d-8893-8f55ad14b935",
   languageName: "Order",
   rest: #{
     enabled: false,

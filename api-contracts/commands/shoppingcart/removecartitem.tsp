@@ -1,4 +1,4 @@
-// m1spec-artifact: command 7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c/412dd18e-ea05-4abf-8ba8-0afb288d8c3e
+// m1spec-artifact: command 0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7/412dd18e-ea05-4abf-8ba8-0afb288d8c3e
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,13 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "412dd18e-ea05-4abf-8ba8-0afb288d8c3e",
   name: "RemoveCartItem",
-  language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+  language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
   languageName: "ShoppingCart",
   rest: #{
     enabled: true,
     method: "DELETE",
     url: "/carts/items",
   },
+  restDecidedBy: "user",
 };
 
 model input {

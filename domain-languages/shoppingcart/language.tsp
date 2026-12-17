@@ -1,11 +1,11 @@
-// m1spec-artifact: domainLanguage 7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c
+// m1spec-artifact: domainLanguage 0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7
 import "../../m1spec/main.tsp";
 
 using M1Spec;
 
 /** The domain language "ShoppingCart". */
 const domainLanguage: DomainLanguage = #{
-  id: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+  id: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
   name: "ShoppingCart",
   description: "Managing a shopper's selected items before checkout.",
   icon: "/iconify/mdi/cart-outline.svg",

@@ -1,4 +1,4 @@
-// m1spec-artifact: event 906514fd-6a67-4f87-90e7-0e94cc90c14c/71778b74-0088-4d78-ad05-bdccc7547a94
+// m1spec-artifact: event eaf78607-64e9-43fc-b24a-3f9a5fc160ed/71778b74-0088-4d78-ad05-bdccc7547a94
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const event: EventContract = #{
   id: "71778b74-0088-4d78-ad05-bdccc7547a94",
   name: "ProductArchived",
-  language: "906514fd-6a67-4f87-90e7-0e94cc90c14c",
+  language: "eaf78607-64e9-43fc-b24a-3f9a5fc160ed",
   languageName: "Catalog",
   response: #{
     enabled: false,

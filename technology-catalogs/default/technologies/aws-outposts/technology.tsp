@@ -1,4 +1,4 @@
-// m1spec-artifact: technology dc70f057-bf89-437f-801f-b5cb5b89f572/1a67e842-3f2a-4790-8203-c7e72692bd31
+// m1spec-artifact: technology f8f575cf-63f6-475d-ad47-fc61a6e7ee33/1a67e842-3f2a-4790-8203-c7e72692bd31
 import "../../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -6,7 +6,7 @@ using M1Spec;
 /** The technology "AWS Outposts" of the catalog "Default": its texts are the files beside this one. */
 const technology: Technology = #{
   id: "1a67e842-3f2a-4790-8203-c7e72692bd31",
-  catalog: "dc70f057-bf89-437f-801f-b5cb5b89f572",
+  catalog: "f8f575cf-63f6-475d-ad47-fc61a6e7ee33",
   catalogName: "Default",
   name: "AWS Outposts",
   description: "description.md",

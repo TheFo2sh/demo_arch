@@ -1,4 +1,4 @@
-// m1spec-artifact: command 906514fd-6a67-4f87-90e7-0e94cc90c14c/2476e517-7ab1-4885-954d-b547841cce5e
+// m1spec-artifact: command eaf78607-64e9-43fc-b24a-3f9a5fc160ed/2476e517-7ab1-4885-954d-b547841cce5e
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,13 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "2476e517-7ab1-4885-954d-b547841cce5e",
   name: "CreateProduct",
-  language: "906514fd-6a67-4f87-90e7-0e94cc90c14c",
+  language: "eaf78607-64e9-43fc-b24a-3f9a5fc160ed",
   languageName: "Catalog",
   rest: #{
     enabled: true,
     method: "POST",
     url: "/products",
   },
+  restDecidedBy: "user",
 };
 
 model input {

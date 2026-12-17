@@ -1,4 +1,4 @@
-// m1spec-artifact: event b0619dc4-8ffa-460f-9b72-210378ff7625/f4f0f9a7-3bc4-4fdd-8b1f-fe91c3adaa00
+// m1spec-artifact: event c9e26b59-0171-445b-b29e-dd67eb23256b/f4f0f9a7-3bc4-4fdd-8b1f-fe91c3adaa00
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const event: EventContract = #{
   id: "f4f0f9a7-3bc4-4fdd-8b1f-fe91c3adaa00",
   name: "StockReservationConsumed",
-  language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
+  language: "c9e26b59-0171-445b-b29e-dd67eb23256b",
   languageName: "Inventory",
   response: #{
     enabled: false,

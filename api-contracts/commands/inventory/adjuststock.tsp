@@ -1,4 +1,4 @@
-// m1spec-artifact: command b0619dc4-8ffa-460f-9b72-210378ff7625/c40b4bf6-fb50-4e4b-9d2d-b50564e776bc
+// m1spec-artifact: command c9e26b59-0171-445b-b29e-dd67eb23256b/c40b4bf6-fb50-4e4b-9d2d-b50564e776bc
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const command: CommandContract = #{
   id: "c40b4bf6-fb50-4e4b-9d2d-b50564e776bc",
   name: "AdjustStock",
-  language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
+  language: "c9e26b59-0171-445b-b29e-dd67eb23256b",
   languageName: "Inventory",
   rest: #{
     enabled: true,

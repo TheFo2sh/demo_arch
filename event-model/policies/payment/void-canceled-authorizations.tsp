@@ -1,4 +1,4 @@
-// m1spec-artifact: policy 3f38fba9-df90-4e90-a85c-f90a2f9008ec/e4071a82-13d9-4cc5-ae1c-a7bc5545aa0f
+// m1spec-artifact: policy 792adce0-3a6d-4fcf-a56d-3b173c8efaff/e4071a82-13d9-4cc5-ae1c-a7bc5545aa0f
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const policy: PolicyRules = #{
   id: "e4071a82-13d9-4cc5-ae1c-a7bc5545aa0f",
   name: "Void canceled authorizations",
-  language: "3f38fba9-df90-4e90-a85c-f90a2f9008ec",
+  language: "792adce0-3a6d-4fcf-a56d-3b173c8efaff",
   languageName: "Payment",
   reactions: #[
     #{

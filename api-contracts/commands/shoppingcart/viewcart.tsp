@@ -1,4 +1,4 @@
-// m1spec-artifact: command 7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c/2ff1fd2c-718b-472a-892d-d6adc5b178e7
+// m1spec-artifact: command 0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7/2ff1fd2c-718b-472a-892d-d6adc5b178e7
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,13 +7,14 @@ using M1Spec;
 const command: CommandContract = #{
   id: "2ff1fd2c-718b-472a-892d-d6adc5b178e7",
   name: "ViewCart",
-  language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+  language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
   languageName: "ShoppingCart",
   rest: #{
     enabled: true,
     method: "GET",
     url: "/carts/{cartId}",
   },
+  restDecidedBy: "user",
 };
 
 model input {

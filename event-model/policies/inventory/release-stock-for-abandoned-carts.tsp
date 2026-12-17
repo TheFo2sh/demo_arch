@@ -1,4 +1,4 @@
-// m1spec-artifact: policy b0619dc4-8ffa-460f-9b72-210378ff7625/d92941f2-e633-4506-be60-0a4423106b74
+// m1spec-artifact: policy c9e26b59-0171-445b-b29e-dd67eb23256b/d92941f2-e633-4506-be60-0a4423106b74
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const policy: PolicyRules = #{
   id: "d92941f2-e633-4506-be60-0a4423106b74",
   name: "Release stock for abandoned carts",
-  language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
+  language: "c9e26b59-0171-445b-b29e-dd67eb23256b",
   languageName: "Inventory",
   reactions: #[
     #{

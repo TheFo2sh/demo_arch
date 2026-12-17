@@ -1,11 +1,11 @@
-// m1spec-artifact: domainLanguage 906514fd-6a67-4f87-90e7-0e94cc90c14c
+// m1spec-artifact: domainLanguage eaf78607-64e9-43fc-b24a-3f9a5fc160ed
 import "../../m1spec/main.tsp";
 
 using M1Spec;
 
 /** The domain language "Catalog". */
 const domainLanguage: DomainLanguage = #{
-  id: "906514fd-6a67-4f87-90e7-0e94cc90c14c",
+  id: "eaf78607-64e9-43fc-b24a-3f9a5fc160ed",
   name: "Catalog",
   description: "Managing products, variants, and the product information offered for sale.",
   icon: "/iconify/mdi/tag-multiple-outline.svg",

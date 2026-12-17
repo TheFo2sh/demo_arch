@@ -1,4 +1,4 @@
-// m1spec-artifact: event 7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c/4fcf7280-8a9c-4e17-bf1c-c5304aa58aaa
+// m1spec-artifact: event 0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7/4fcf7280-8a9c-4e17-bf1c-c5304aa58aaa
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const event: EventContract = #{
   id: "4fcf7280-8a9c-4e17-bf1c-c5304aa58aaa",
   name: "CartCreated",
-  language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+  language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
   languageName: "ShoppingCart",
   response: #{
     enabled: false,

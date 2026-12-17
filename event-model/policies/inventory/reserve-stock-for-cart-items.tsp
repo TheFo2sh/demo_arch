@@ -1,4 +1,4 @@
-// m1spec-artifact: policy b0619dc4-8ffa-460f-9b72-210378ff7625/06a1e287-63dd-4d37-a00d-b619da168af3
+// m1spec-artifact: policy c9e26b59-0171-445b-b29e-dd67eb23256b/06a1e287-63dd-4d37-a00d-b619da168af3
 import "../../../m1spec/main.tsp";
 
 using M1Spec;
@@ -7,7 +7,7 @@ using M1Spec;
 const policy: PolicyRules = #{
   id: "06a1e287-63dd-4d37-a00d-b619da168af3",
   name: "Reserve stock for cart items",
-  language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
+  language: "c9e26b59-0171-445b-b29e-dd67eb23256b",
   languageName: "Inventory",
   reactions: #[
     #{

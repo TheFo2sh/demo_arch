@@ -1,11 +1,11 @@
-// m1spec-artifact: domainStory a67ae869-97ff-4a40-a025-13a8da43f7cb
+// m1spec-artifact: domainStory 7a061546-c5b9-4d20-ab35-5da3940b62bc
 import "../m1spec/main.tsp";
 
 using M1Spec;
 
 /** The domain story "Shop and fill a cart", with the event model built from it. */
 const domainStory: DomainStory = #{
-  id: "a67ae869-97ff-4a40-a025-13a8da43f7cb",
+  id: "7a061546-c5b9-4d20-ab35-5da3940b62bc",
   name: "Shop and fill a cart",
   actors: #[
     #{
@@ -13,7 +13,7 @@ const domainStory: DomainStory = #{
       name: "Shopper",
       icon: "Shopper",
       item: #{
-        language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+        language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
         languageName: "ShoppingCart",
         item: "88ddb6bd-8ce2-4877-bd31-ce2033d471a7",
         itemName: "Shopper",
@@ -24,7 +24,7 @@ const domainStory: DomainStory = #{
       name: "CatalogService",
       icon: "CatalogService",
       item: #{
-        language: "906514fd-6a67-4f87-90e7-0e94cc90c14c",
+        language: "eaf78607-64e9-43fc-b24a-3f9a5fc160ed",
         languageName: "Catalog",
         item: "600ced7f-3b42-48e0-a455-a4d1f594355f",
         itemName: "CatalogService",
@@ -35,7 +35,7 @@ const domainStory: DomainStory = #{
       name: "CartService",
       icon: "CartService",
       item: #{
-        language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+        language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
         languageName: "ShoppingCart",
         item: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         itemName: "CartService",
@@ -46,7 +46,7 @@ const domainStory: DomainStory = #{
       name: "InventoryService",
       icon: "InventoryService",
       item: #{
-        language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
+        language: "c9e26b59-0171-445b-b29e-dd67eb23256b",
         languageName: "Inventory",
         item: "99a2cdbb-6c1b-4cf0-ae2f-3d6f0ac774b5",
         itemName: "InventoryService",
@@ -59,7 +59,7 @@ const domainStory: DomainStory = #{
       name: "Product",
       icon: "Product",
       item: #{
-        language: "906514fd-6a67-4f87-90e7-0e94cc90c14c",
+        language: "eaf78607-64e9-43fc-b24a-3f9a5fc160ed",
         languageName: "Catalog",
         item: "01adf4ad-bc5b-42ea-a69f-9375b91fa1bb",
         itemName: "Product",
@@ -70,7 +70,7 @@ const domainStory: DomainStory = #{
       name: "ShoppingCart",
       icon: "ShoppingCart",
       item: #{
-        language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+        language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
         languageName: "ShoppingCart",
         item: "24667bd8-6315-4b4a-952f-da962a59924c",
         itemName: "ShoppingCart",
@@ -81,7 +81,7 @@ const domainStory: DomainStory = #{
       name: "CartItem",
       icon: "CartItem",
       item: #{
-        language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+        language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
         languageName: "ShoppingCart",
         item: "0f1f1171-d1d7-442b-9fad-8094415d99a2",
         itemName: "CartItem",
@@ -92,7 +92,7 @@ const domainStory: DomainStory = #{
       name: "StockReservation",
       icon: "StockReservation",
       item: #{
-        language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
+        language: "c9e26b59-0171-445b-b29e-dd67eb23256b",
         languageName: "Inventory",
         item: "48d7d33b-189d-4856-ae63-de6df67a1fc8",
         itemName: "StockReservation",
@@ -103,7 +103,7 @@ const domainStory: DomainStory = #{
       name: "CartItem",
       icon: "CartItem",
       item: #{
-        language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+        language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
         languageName: "ShoppingCart",
         item: "0f1f1171-d1d7-442b-9fad-8094415d99a2",
         itemName: "CartItem",
@@ -114,7 +114,7 @@ const domainStory: DomainStory = #{
       name: "CartItem",
       icon: "CartItem",
       item: #{
-        language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+        language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
         languageName: "ShoppingCart",
         item: "0f1f1171-d1d7-442b-9fad-8094415d99a2",
         itemName: "CartItem",
@@ -125,7 +125,7 @@ const domainStory: DomainStory = #{
       name: "ShoppingCart",
       icon: "ShoppingCart",
       item: #{
-        language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+        language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
         languageName: "ShoppingCart",
         item: "24667bd8-6315-4b4a-952f-da962a59924c",
         itemName: "ShoppingCart",
@@ -136,7 +136,7 @@ const domainStory: DomainStory = #{
       name: "StockReservation",
       icon: "StockReservation",
       item: #{
-        language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
+        language: "c9e26b59-0171-445b-b29e-dd67eb23256b",
         languageName: "Inventory",
         item: "48d7d33b-189d-4856-ae63-de6df67a1fc8",
         itemName: "StockReservation",
@@ -147,7 +147,7 @@ const domainStory: DomainStory = #{
       name: "ShoppingCart",
       icon: "ShoppingCart",
       item: #{
-        language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+        language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
         languageName: "ShoppingCart",
         item: "24667bd8-6315-4b4a-952f-da962a59924c",
         itemName: "ShoppingCart",
@@ -284,7 +284,7 @@ const domainStory: DomainStory = #{
         system: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         systemName: "CartService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "0a6d7b0f-4908-4318-b29b-72b8b52eac4e",
           itemName: "CreateCart",
@@ -297,7 +297,7 @@ const domainStory: DomainStory = #{
         system: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         systemName: "CartService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "4fcf7280-8a9c-4e17-bf1c-c5304aa58aaa",
           itemName: "CartCreated",
@@ -310,7 +310,7 @@ const domainStory: DomainStory = #{
         system: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         systemName: "CartService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "c70add8c-051f-4ff0-8d54-9f54e55b153b",
           itemName: "AddCartItem",
@@ -323,7 +323,7 @@ const domainStory: DomainStory = #{
         system: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         systemName: "CartService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "9dac36f2-c561-4c76-9b1f-450b837b68dd",
           itemName: "CartItemAdded",
@@ -336,7 +336,7 @@ const domainStory: DomainStory = #{
         system: "99a2cdbb-6c1b-4cf0-ae2f-3d6f0ac774b5",
         systemName: "InventoryService",
         item: #{
-          language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
+          language: "c9e26b59-0171-445b-b29e-dd67eb23256b",
           languageName: "Inventory",
           item: "51a18650-4d06-4c10-be53-a1945a2082cf",
           itemName: "ReserveStock",
@@ -349,7 +349,7 @@ const domainStory: DomainStory = #{
         system: "99a2cdbb-6c1b-4cf0-ae2f-3d6f0ac774b5",
         systemName: "InventoryService",
         item: #{
-          language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
+          language: "c9e26b59-0171-445b-b29e-dd67eb23256b",
           languageName: "Inventory",
           item: "fcdbe63d-2966-4617-80f4-b75897c32ac5",
           itemName: "StockReserved",
@@ -362,7 +362,7 @@ const domainStory: DomainStory = #{
         system: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         systemName: "CartService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "4a8473f6-2da0-42ab-99ed-2dafc66119a7",
           itemName: "ChangeCartItemQuantity",
@@ -375,7 +375,7 @@ const domainStory: DomainStory = #{
         system: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         systemName: "CartService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "7a6d129b-3510-454d-ace6-92a5e54f80cd",
           itemName: "CartItemQuantityChanged",
@@ -388,7 +388,7 @@ const domainStory: DomainStory = #{
         system: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         systemName: "CartService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "412dd18e-ea05-4abf-8ba8-0afb288d8c3e",
           itemName: "RemoveCartItem",
@@ -401,7 +401,7 @@ const domainStory: DomainStory = #{
         system: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         systemName: "CartService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "0f75d116-9acc-4bc9-8176-7f7fb7eabb17",
           itemName: "CartItemRemoved",
@@ -414,7 +414,7 @@ const domainStory: DomainStory = #{
         system: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         systemName: "CartService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "56cb61a2-5fcf-40a5-9cfd-c0f5cb4df24d",
           itemName: "AbandonCart",
@@ -427,7 +427,7 @@ const domainStory: DomainStory = #{
         system: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         systemName: "CartService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "ae6770c5-f955-46e6-b8e7-53c33eafb407",
           itemName: "CartAbandoned",
@@ -440,7 +440,7 @@ const domainStory: DomainStory = #{
         system: "99a2cdbb-6c1b-4cf0-ae2f-3d6f0ac774b5",
         systemName: "InventoryService",
         item: #{
-          language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
+          language: "c9e26b59-0171-445b-b29e-dd67eb23256b",
           languageName: "Inventory",
           item: "93d9093e-6b77-4427-8791-b8ca8ebb2526",
           itemName: "ReleaseStockReservation",
@@ -453,7 +453,7 @@ const domainStory: DomainStory = #{
         system: "99a2cdbb-6c1b-4cf0-ae2f-3d6f0ac774b5",
         systemName: "InventoryService",
         item: #{
-          language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
+          language: "c9e26b59-0171-445b-b29e-dd67eb23256b",
           languageName: "Inventory",
           item: "d8a4bebb-ea68-433e-a5b7-5f9cde27c97c",
           itemName: "StockReservationReleased",
@@ -466,7 +466,7 @@ const domainStory: DomainStory = #{
         system: "600ced7f-3b42-48e0-a455-a4d1f594355f",
         systemName: "CatalogService",
         item: #{
-          language: "906514fd-6a67-4f87-90e7-0e94cc90c14c",
+          language: "eaf78607-64e9-43fc-b24a-3f9a5fc160ed",
           languageName: "Catalog",
           item: "62f9e8a8-ac8f-46a8-b85f-878aa47e6f56",
           itemName: "ListPublishedProducts",
@@ -479,7 +479,7 @@ const domainStory: DomainStory = #{
         system: "600ced7f-3b42-48e0-a455-a4d1f594355f",
         systemName: "CatalogService",
         item: #{
-          language: "906514fd-6a67-4f87-90e7-0e94cc90c14c",
+          language: "eaf78607-64e9-43fc-b24a-3f9a5fc160ed",
           languageName: "Catalog",
           item: "28b8c2af-d1f5-446a-833e-f9ceef98e2ce",
           itemName: "ProductPublished",
@@ -492,7 +492,7 @@ const domainStory: DomainStory = #{
         system: "600ced7f-3b42-48e0-a455-a4d1f594355f",
         systemName: "CatalogService",
         item: #{
-          language: "906514fd-6a67-4f87-90e7-0e94cc90c14c",
+          language: "eaf78607-64e9-43fc-b24a-3f9a5fc160ed",
           languageName: "Catalog",
           item: "2ccb7b86-1f5c-44bc-8986-0ac84a51e2fe",
           itemName: "ProductUpdated",
@@ -505,7 +505,7 @@ const domainStory: DomainStory = #{
         system: "600ced7f-3b42-48e0-a455-a4d1f594355f",
         systemName: "CatalogService",
         item: #{
-          language: "906514fd-6a67-4f87-90e7-0e94cc90c14c",
+          language: "eaf78607-64e9-43fc-b24a-3f9a5fc160ed",
           languageName: "Catalog",
           item: "71778b74-0088-4d78-ad05-bdccc7547a94",
           itemName: "ProductArchived",
@@ -518,7 +518,7 @@ const domainStory: DomainStory = #{
         system: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         systemName: "CartService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "2ff1fd2c-718b-472a-892d-d6adc5b178e7",
           itemName: "ViewCart",
@@ -531,7 +531,7 @@ const domainStory: DomainStory = #{
         system: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         systemName: "CartService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "84a86e15-0b99-4892-b62f-1aa2648a7703",
           itemName: "ListIdleCarts",
@@ -565,7 +565,7 @@ const domainStory: DomainStory = #{
         system: "99a2cdbb-6c1b-4cf0-ae2f-3d6f0ac774b5",
         systemName: "InventoryService",
         item: #{
-          language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
+          language: "c9e26b59-0171-445b-b29e-dd67eb23256b",
           languageName: "Inventory",
           item: "06a1e287-63dd-4d37-a00d-b619da168af3",
           itemName: "Reserve stock for cart items",
@@ -592,7 +592,7 @@ const domainStory: DomainStory = #{
         system: "83ba0e9b-1470-4766-9d78-b228fc9b78f4",
         systemName: "CartService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "ca999342-e542-4ea1-adfa-0d266c67e4b8",
           itemName: "TimeTrigger",
@@ -605,7 +605,7 @@ const domainStory: DomainStory = #{
         system: "99a2cdbb-6c1b-4cf0-ae2f-3d6f0ac774b5",
         systemName: "InventoryService",
         item: #{
-          language: "b0619dc4-8ffa-460f-9b72-210378ff7625",
+          language: "c9e26b59-0171-445b-b29e-dd67eb23256b",
           languageName: "Inventory",
           item: "d92941f2-e633-4506-be60-0a4423106b74",
           itemName: "Release stock for abandoned carts",
@@ -625,7 +625,7 @@ const domainStory: DomainStory = #{
         system: "b938331f-d389-4bcc-9eb0-db49d6c32942",
         systemName: "OrderManagementService",
         item: #{
-          language: "7fd31af7-0ed5-46f3-b3f1-0b10aed5e79c",
+          language: "0843c8a3-9cd6-4ad3-a8f1-b3f577d6f9e7",
           languageName: "ShoppingCart",
           item: "88ddb6bd-8ce2-4877-bd31-ce2033d471a7",
           itemName: "Shopper",

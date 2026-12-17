@@ -9,11 +9,11 @@ const system: SystemColumns = #{
   name: "CatalogService",
   stories: #[
     #{
-      story: "a67ae869-97ff-4a40-a025-13a8da43f7cb",
+      story: "7a061546-c5b9-4d20-ab35-5da3940b62bc",
       storyName: "Shop and fill a cart",
       commands: #[
         #{
-          language: "906514fd-6a67-4f87-90e7-0e94cc90c14c",
+          language: "eaf78607-64e9-43fc-b24a-3f9a5fc160ed",
           id: "62f9e8a8-ac8f-46a8-b85f-878aa47e6f56",
           name: "ListPublishedProducts",
         },
@@ -21,17 +21,17 @@ const system: SystemColumns = #{
       policies: #[],
       events: #[
         #{
-          language: "906514fd-6a67-4f87-90e7-0e94cc90c14c",
+          language: "eaf78607-64e9-43fc-b24a-3f9a5fc160ed",
           id: "28b8c2af-d1f5-446a-833e-f9ceef98e2ce",
           name: "ProductPublished",
         },
         #{
-          language: "906514fd-6a67-4f87-90e7-0e94cc90c14c",
+          language: "eaf78607-64e9-43fc-b24a-3f9a5fc160ed",
           id: "2ccb7b86-1f5c-44bc-8986-0ac84a51e2fe",
           name: "ProductUpdated",
         },
         #{
-          language: "906514fd-6a67-4f87-90e7-0e94cc90c14c",
+          language: "eaf78607-64e9-43fc-b24a-3f9a5fc160ed",
           id: "71778b74-0088-4d78-ad05-bdccc7547a94",
           name: "ProductArchived",
         },
